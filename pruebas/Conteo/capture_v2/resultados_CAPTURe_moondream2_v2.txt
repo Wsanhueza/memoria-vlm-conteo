@@ -1,0 +1,256 @@
+BENCHMARK: CAPTURe
+MODELO: vikhyatk/moondream2 (revision=2025-06-21)
+FECHA: 2026-11-20T02:59:17.220013
+MUESTRA_REAL: 100/824
+MUESTRA_SINTETICA: 100/1150
+SEMILLA: 42
+--------------------------------------------------
+VRAM_PICO_MB: 5126.55
+RAM_PICO_MB: 2376.82
+--------------------------------------------------
+[REAL]
+  N: 100
+  TIMEOUT_RATE: 0.0000
+  PARSE_FAIL_RATE: 0.0400
+  ACCURACY_EXACTA: 0.0521
+  MAE: 50.6562
+  VARIANZA_ERROR: 6796.9227
+  TIEMPO_MEDIO_SEG: 5.1838
+--------------------------------------------------
+[SINTETICO]
+  N: 100
+  TIMEOUT_RATE: 0.0000
+  PARSE_FAIL_RATE: 0.3900
+  ACCURACY_EXACTA: 0.1803
+  MAE: 3.2295
+  VARIANZA_ERROR: 13.6464
+  TIEMPO_MEDIO_SEG: 2.3775
+--------------------------------------------------
+DESGLOSE_REAL_POR_BUCKET_MAGNITUD
+  8-15: n=20 accuracy=0.2500 mae=2.0500
+  16-28: n=26 accuracy=0.0000 mae=8.1923
+  29-67: n=20 accuracy=0.0000 mae=22.8000
+  68-907: n=30 accuracy=0.0000 mae=138.4333
+--------------------------------------------------
+DESGLOSE_SINTETICO_POR_VALOR_EXACTO
+  GT=5: n=7 accuracy=0.4286 mae=0.8571
+  GT=6: n=11 accuracy=0.2727 mae=1.1818
+  GT=7: n=9 accuracy=0.3333 mae=0.8889
+  GT=8: n=7 accuracy=0.1429 mae=2.1429
+  GT=9: n=7 accuracy=0.1429 mae=3.2857
+  GT=10: n=8 accuracy=0.0000 mae=4.3750
+  GT=11: n=1 accuracy=0.0000 mae=4.0000
+  GT=12: n=6 accuracy=0.0000 mae=5.5000
+  GT=15: n=5 accuracy=0.0000 mae=12.0000
+--------------------------------------------------
+DESGLOSE_SINTETICO_POR_NUM_OCCLUDED
+  num_occluded=1: n=33 accuracy=0.3333 mae=1.0000
+  num_occluded=2: n=6 accuracy=0.0000 mae=6.3333
+  num_occluded=3: n=13 accuracy=0.0000 mae=3.6923
+  num_occluded=4: n=3 accuracy=0.0000 mae=7.6667
+  num_occluded=5: n=2 accuracy=0.0000 mae=8.0000
+  num_occluded=6: n=2 accuracy=0.0000 mae=12.0000
+  num_occluded=9: n=1 accuracy=0.0000 mae=3.0000
+  num_occluded=10: n=1 accuracy=0.0000 mae=12.0000
+--------------------------------------------------
+DETALLE_POR_PREGUNTA (subset | categoria | num_occluded | ground_truth | prediccion | parse_fail | timeout | error_abs | tiempo_seg)
+  real | oranges | nan | 437 | 1.0 | False | False | 436.0 | 4.302
+  sintetico | green_circle | 1.0 | 8 | 9.0 | False | False | 1.0 | 1.712
+  sintetico | red_square | 2.0 | 12 | nan | True | False | nan | 2.665
+  sintetico | purple_circle | 1.0 | 10 | 9.0 | False | False | 1.0 | 3.077
+  sintetico | blue_circle | 3.0 | 15 | nan | True | False | nan | 2.300
+  sintetico | red_circle | 1.0 | 10 | 9.0 | False | False | 1.0 | 2.151
+  real | sunglasses | nan | 198 | 100.0 | False | False | 98.0 | 4.930
+  real | cups | nan | 38 | 15.0 | False | False | 23.0 | 3.905
+  real | mosaic tiles | nan | 18 | 9.0 | False | False | 9.0 | 4.193
+  real | cupcake tray | nan | 12 | 12.0 | False | False | 0.0 | 4.244
+  sintetico | red_square | 6.0 | 15 | 3.0 | False | False | 12.0 | 2.200
+  sintetico | blue_circle | 1.0 | 5 | 3.0 | False | False | 2.0 | 2.210
+  sintetico | blue_square | 6.0 | 15 | 3.0 | False | False | 12.0 | 2.227
+  real | sunglasses | nan | 27 | 12.0 | False | False | 15.0 | 4.430
+  sintetico | purple_circle | 3.0 | 14 | nan | True | False | nan | 2.045
+  sintetico | purple_square | 1.0 | 6 | 5.0 | False | False | 1.0 | 1.859
+  real | roof tiles | nan | 134 | 24.0 | False | False | 110.0 | 4.421
+  sintetico | blue_circle | 3.0 | 14 | nan | True | False | nan | 2.265
+  real | cupcake tray | nan | 12 | 9.0 | False | False | 3.0 | 4.196
+  real | finger foods | nan | 21 | 18.0 | False | False | 3.0 | 4.242
+  sintetico | orange_circle | 5.0 | 15 | 3.0 | False | False | 12.0 | 2.324
+  real | mini blinds | nan | 25 | 12.0 | False | False | 13.0 | 4.522
+  real | toilet paper rolls | nan | 10 | 8.0 | False | False | 2.0 | 4.265
+  sintetico | green_circle | 5.0 | 13 | nan | True | False | nan | 2.435
+  sintetico | red_circle | 3.0 | 7 | 6.0 | False | False | 1.0 | 2.474
+  sintetico | red_square | 3.0 | 12 | nan | True | False | nan | 2.212
+  real | flower pots | nan | 49 | 36.0 | False | False | 13.0 | 4.851
+  sintetico | purple_circle | 3.0 | 11 | nan | True | False | nan | 2.146
+  real | cupcake tray | nan | 8 | 9.0 | False | False | 1.0 | 4.684
+  sintetico | green_circle | 5.0 | 10 | nan | True | False | nan | 2.339
+  real | bricks | nan | 169 | 24.0 | False | False | 145.0 | 4.666
+  sintetico | red_square | 5.0 | 11 | nan | True | False | nan | 2.375
+  real | marbles | nan | 9 | 9.0 | False | False | 0.0 | 4.623
+  real | bricks | nan | 68 | 9.0 | False | False | 59.0 | 4.670
+  sintetico | red_circle | 1.0 | 5 | 5.0 | False | False | 0.0 | 2.094
+  real | bricks | nan | 69 | 15.0 | False | False | 54.0 | 5.006
+  real | apples | nan | 24 | 15.0 | False | False | 9.0 | 4.924
+  sintetico | blue_square | 2.0 | 12 | 3.0 | False | False | 9.0 | 2.542
+  real | finger foods | nan | 30 | 12.0 | False | False | 18.0 | 5.118
+  sintetico | orange_square | 3.0 | 12 | nan | True | False | nan | 2.580
+  sintetico | red_circle | 1.0 | 8 | 2.0 | False | False | 6.0 | 2.873
+  real | plates | nan | 59 | 24.0 | False | False | 35.0 | 5.670
+  real | watches | nan | 111 | 1.0 | False | False | 110.0 | 4.980
+  sintetico | red_circle | 5.0 | 13 | nan | True | False | nan | 2.529
+  sintetico | green_circle | 2.0 | 10 | 2.0 | False | False | 8.0 | 2.611
+  real | cupcake tray | nan | 12 | 9.0 | False | False | 3.0 | 5.170
+  sintetico | red_square | 4.0 | 10 | 2.0 | False | False | 8.0 | 2.388
+  sintetico | green_circle | 3.0 | 13 | nan | True | False | nan | 2.333
+  real | bread rolls | nan | 24 | 18.0 | False | False | 6.0 | 4.973
+  sintetico | orange_square | 1.0 | 7 | 7.0 | False | False | 0.0 | 2.032
+  sintetico | red_circle | 1.0 | 6 | 2.0 | False | False | 4.0 | 2.320
+  real | keyboard keys | nan | 102 | 13.0 | False | False | 89.0 | 5.259
+  sintetico | blue_square | 1.0 | 7 | 7.0 | False | False | 0.0 | 2.027
+  sintetico | red_square | 3.0 | 9 | 8.0 | False | False | 1.0 | 2.326
+  real | roof tiles | nan | 16 | 8.0 | False | False | 8.0 | 4.613
+  real | windows | nan | 171 | 24.0 | False | False | 147.0 | 4.906
+  sintetico | orange_square | 3.0 | 12 | 9.0 | False | False | 3.0 | 2.387
+  sintetico | red_square | 1.0 | 7 | 6.0 | False | False | 1.0 | 2.399
+  real | balls | nan | 169 | 24.0 | False | False | 145.0 | 5.370
+  real | roof tiles | nan | 27 | 10.0 | False | False | 17.0 | 4.805
+  sintetico | green_circle | 2.0 | 9 | 3.0 | False | False | 6.0 | 2.387
+  real | cupcake tray | nan | 8 | 6.0 | False | False | 2.0 | 5.639
+  sintetico | green_circle | 1.0 | 6 | 5.0 | False | False | 1.0 | 2.509
+  sintetico | red_square | 10.0 | 15 | 3.0 | False | False | 12.0 | 2.506
+  sintetico | red_circle | 3.0 | 10 | 3.0 | False | False | 7.0 | 2.514
+  real | cupcake tray | nan | 9 | 9.0 | False | False | 0.0 | 5.234
+  sintetico | green_circle | 2.0 | 9 | 1.0 | False | False | 8.0 | 2.664
+  real | tomatoes | nan | 18 | 12.0 | False | False | 6.0 | 4.803
+  real | spoon | nan | 36 | 18.0 | False | False | 18.0 | 5.191
+  sintetico | blue_square | 3.0 | 6 | 3.0 | False | False | 3.0 | 2.567
+  sintetico | red_circle | 1.0 | 5 | 3.0 | False | False | 2.0 | 2.452
+  sintetico | red_circle | 1.0 | 6 | 5.0 | False | False | 1.0 | 2.101
+  real | gemstones | nan | 12 | 10.0 | False | False | 2.0 | 4.717
+  real | candles | nan | 20 | 18.0 | False | False | 2.0 | 4.689
+  sintetico | orange_square | 4.0 | 12 | 9.0 | False | False | 3.0 | 2.088
+  real | cupcake tray | nan | 12 | 10.0 | False | False | 2.0 | 4.688
+  sintetico | blue_square | 3.0 | 11 | nan | True | False | nan | 2.401
+  real | mosaic tiles | nan | 144 | 16.0 | False | False | 128.0 | 5.267
+  real | bread rolls | nan | 12 | 10.0 | False | False | 2.0 | 5.134
+  sintetico | purple_circle | 3.0 | 13 | nan | True | False | nan | 2.384
+  real | cups | nan | 22 | 14.0 | False | False | 8.0 | 4.728
+  sintetico | orange_square | 1.0 | 6 | 6.0 | False | False | 0.0 | 2.103
+  sintetico | orange_square | 1.0 | 8 | 7.0 | False | False | 1.0 | 2.111
+  sintetico | blue_square | 4.0 | 15 | 3.0 | False | False | 12.0 | 2.453
+  sintetico | blue_circle | 3.0 | 14 | nan | True | False | nan | 2.654
+  real | chairs | nan | 131 | nan | True | False | nan | 5.846
+  real | keyboard keys | nan | 104 | 19.0 | False | False | 85.0 | 5.592
+  sintetico | orange_square | 3.0 | 15 | nan | True | False | nan | 2.842
+  sintetico | purple_square | 3.0 | 14 | nan | True | False | nan | 2.347
+  sintetico | orange_circle | 3.0 | 9 | 8.0 | False | False | 1.0 | 2.440
+  real | keyboard keys | nan | 78 | 19.0 | False | False | 59.0 | 5.600
+  real | flower pots | nan | 68 | nan | True | False | nan | 5.963
+  sintetico | red_circle | 1.0 | 7 | 6.0 | False | False | 1.0 | 2.509
+  sintetico | orange_circle | 1.0 | 6 | 5.0 | False | False | 1.0 | 2.387
+  sintetico | blue_circle | 3.0 | 10 | 2.0 | False | False | 8.0 | 2.570
+  real | donuts tray | nan | 12 | 9.0 | False | False | 3.0 | 5.199
+  real | candles | nan | 17 | 15.0 | False | False | 2.0 | 5.149
+  sintetico | orange_square | 1.0 | 7 | 6.0 | False | False | 1.0 | 2.472
+  sintetico | green_square | 3.0 | 14 | nan | True | False | nan | 2.440
+  real | keyboard keys | nan | 108 | 9.0 | False | False | 99.0 | 5.488
+  sintetico | orange_circle | 3.0 | 12 | 3.0 | False | False | 9.0 | 2.519
+  real | beads | nan | 115 | 9.0 | False | False | 106.0 | 5.142
+  real | mini blinds | nan | 10 | 6.0 | False | False | 4.0 | 5.108
+  sintetico | purple_circle | 1.0 | 7 | 7.0 | False | False | 0.0 | 2.392
+  real | jade stones | nan | 27 | 10.0 | False | False | 17.0 | 5.107
+  real | beads | nan | 49 | 10.0 | False | False | 39.0 | 4.721
+  sintetico | green_square | 1.0 | 5 | 4.0 | False | False | 1.0 | 2.086
+  sintetico | blue_circle | 7.0 | 10 | nan | True | False | nan | 2.530
+  sintetico | red_square | 3.0 | 13 | nan | True | False | nan | 2.310
+  sintetico | purple_circle | 5.0 | 11 | 7.0 | False | False | 4.0 | 2.348
+  sintetico | red_circle | 3.0 | 12 | nan | True | False | nan | 2.422
+  sintetico | orange_circle | 3.0 | 13 | nan | True | False | nan | 2.361
+  real | candles | nan | 39 | 24.0 | False | False | 15.0 | 5.011
+  real | cups | nan | 17 | 10.0 | False | False | 7.0 | 4.698
+  sintetico | orange_square | 3.0 | 12 | nan | True | False | nan | 2.451
+  sintetico | purple_square | 3.0 | 10 | 9.0 | False | False | 1.0 | 2.395
+  sintetico | blue_square | 3.0 | 14 | nan | True | False | nan | 2.615
+  sintetico | purple_square | 9.0 | 12 | 9.0 | False | False | 3.0 | 2.098
+  sintetico | orange_square | 1.0 | 6 | 5.0 | False | False | 1.0 | 2.091
+  real | mosaic tiles | nan | 150 | 24.0 | False | False | 126.0 | 5.310
+  real | cars | nan | 73 | 30.0 | False | False | 43.0 | 4.959
+  real | sunglasses | nan | 81 | 0.0 | False | False | 81.0 | 4.697
+  real | shirts | nan | 186 | 24.0 | False | False | 162.0 | 4.717
+  real | toilet paper rolls | nan | 33 | 19.0 | False | False | 14.0 | 4.723
+  sintetico | blue_circle | 2.0 | 12 | 6.0 | False | False | 6.0 | 3.212
+  sintetico | green_square | 2.0 | 13 | nan | True | False | nan | 2.307
+  real | marbles | nan | 42 | 24.0 | False | False | 18.0 | 5.108
+  real | polka dots | nan | 270 | 9.0 | False | False | 261.0 | 5.110
+  real | grapes | nan | 32 | 24.0 | False | False | 8.0 | 4.693
+  real | macarons | nan | 229 | 100.0 | False | False | 129.0 | 20.875
+  real | tomatoes | nan | 48 | 12.0 | False | False | 36.0 | 4.989
+  real | candles | nan | 33 | 12.0 | False | False | 21.0 | 5.331
+  real | shirts | nan | 191 | 1.0 | False | False | 190.0 | 4.726
+  sintetico | purple_circle | 3.0 | 14 | nan | True | False | nan | 2.461
+  sintetico | blue_square | 3.0 | 8 | 5.0 | False | False | 3.0 | 2.110
+  sintetico | blue_square | 1.0 | 7 | nan | True | False | nan | 2.383
+  real | pencils | nan | 24 | 12.0 | False | False | 12.0 | 5.139
+  sintetico | blue_circle | 3.0 | 12 | nan | True | False | nan | 2.579
+  sintetico | purple_circle | 3.0 | 9 | nan | True | False | nan | 2.580
+  real | polka dots | nan | 501 | 100.0 | False | False | 401.0 | 5.442
+  real | cupcake tray | nan | 24 | 19.0 | False | False | 5.0 | 5.171
+  sintetico | red_square | 1.0 | 5 | 5.0 | False | False | 0.0 | 2.121
+  real | toilet paper rolls | nan | 50 | nan | True | False | nan | 7.312
+  real | roof tiles | nan | 197 | 0.0 | False | False | 197.0 | 5.194
+  real | marbles | nan | 150 | 12.0 | False | False | 138.0 | 5.928
+  real | books | nan | 15 | 10.0 | False | False | 5.0 | 4.783
+  sintetico | red_circle | 1.0 | 10 | nan | True | False | nan | 2.388
+  real | apples | nan | 33 | 12.0 | False | False | 21.0 | 4.772
+  real | roof tiles | nan | 152 | 100.0 | False | False | 52.0 | 5.479
+  real | cupcake tray | nan | 12 | 12.0 | False | False | 0.0 | 5.242
+  sintetico | red_circle | 3.0 | 10 | nan | True | False | nan | 2.386
+  sintetico | green_square | 3.0 | 7 | 5.0 | False | False | 2.0 | 2.117
+  real | candles | nan | 24 | 18.0 | False | False | 6.0 | 4.783
+  real | windows | nan | 49 | 18.0 | False | False | 31.0 | 5.200
+  real | comic books | nan | 25 | 15.0 | False | False | 10.0 | 5.230
+  real | carrom board pieces | nan | 19 | 15.0 | False | False | 4.0 | 4.787
+  real | flower pots | nan | 76 | 12.0 | False | False | 64.0 | 4.752
+  real | nail polish | nan | 40 | 24.0 | False | False | 16.0 | 5.168
+  sintetico | green_square | 1.0 | 7 | nan | True | False | nan | 2.393
+  sintetico | blue_square | 1.0 | 6 | 6.0 | False | False | 0.0 | 2.121
+  real | windows | nan | 40 | 12.0 | False | False | 28.0 | 4.745
+  sintetico | blue_square | 1.0 | 5 | 4.0 | False | False | 1.0 | 2.592
+  real | chairs | nan | 40 | nan | True | False | nan | 6.254
+  sintetico | blue_square | 1.0 | 8 | nan | True | False | nan | 2.534
+  real | cups | nan | 12 | 9.0 | False | False | 3.0 | 5.221
+  sintetico | blue_square | 1.0 | 11 | nan | True | False | nan | 2.444
+  real | sunglasses | nan | 68 | 18.0 | False | False | 50.0 | 5.224
+  real | cupcake tray | nan | 16 | 12.0 | False | False | 4.0 | 4.787
+  real | pencils | nan | 24 | 12.0 | False | False | 12.0 | 5.198
+  sintetico | purple_circle | 3.0 | 13 | nan | True | False | nan | 2.361
+  sintetico | orange_square | 3.0 | 12 | nan | True | False | nan | 2.481
+  real | beads | nan | 43 | 24.0 | False | False | 19.0 | 5.384
+  sintetico | blue_square | 2.0 | 9 | nan | True | False | nan | 2.383
+  sintetico | red_circle | 3.0 | 9 | 3.0 | False | False | 6.0 | 2.492
+  sintetico | red_circle | 1.0 | 7 | 5.0 | False | False | 2.0 | 2.552
+  real | windows | nan | 62 | 36.0 | False | False | 26.0 | 4.697
+  sintetico | red_square | 3.0 | 13 | nan | True | False | nan | 2.305
+  sintetico | green_circle | 1.0 | 6 | 5.0 | False | False | 1.0 | 2.094
+  sintetico | purple_circle | 1.0 | 5 | 5.0 | False | False | 0.0 | 2.406
+  sintetico | green_circle | 1.0 | 8 | 8.0 | False | False | 0.0 | 2.518
+  real | chairs | nan | 67 | 30.0 | False | False | 37.0 | 6.435
+  real | beads | nan | 19 | 10.0 | False | False | 9.0 | 5.164
+  real | green peas | nan | 32 | 12.0 | False | False | 20.0 | 4.781
+  real | windows | nan | 23 | 12.0 | False | False | 11.0 | 4.768
+  real | bowls | nan | 16 | 12.0 | False | False | 4.0 | 5.555
+  sintetico | blue_square | 1.0 | 8 | nan | True | False | nan | 2.669
+  sintetico | orange_circle | 1.0 | 10 | 9.0 | False | False | 1.0 | 2.437
+  real | candles | nan | 9 | 6.0 | False | False | 3.0 | 4.795
+  sintetico | red_square | 2.0 | 9 | 8.0 | False | False | 1.0 | 2.552
+  sintetico | green_square | 1.0 | 6 | 6.0 | False | False | 0.0 | 2.120
+  real | cupcake tray | nan | 12 | 12.0 | False | False | 0.0 | 5.213
+  sintetico | blue_square | 3.0 | 8 | 5.0 | False | False | 3.0 | 2.116
+  real | candles | nan | 9 | 6.0 | False | False | 3.0 | 4.761
+  real | chicken wings | nan | 28 | 18.0 | False | False | 10.0 | 4.771
+  real | donuts tray | nan | 12 | 9.0 | False | False | 3.0 | 4.785
+  real | windows | nan | 381 | 24.0 | False | False | 357.0 | 5.328
+  sintetico | green_square | 1.0 | 8 | 9.0 | False | False | 1.0 | 2.126
+  real | cups | nan | 22 | 18.0 | False | False | 4.0 | 5.212
+  real | flower pots | nan | 68 | 36.0 | False | False | 32.0 | 5.031
+  sintetico | purple_circle | 1.0 | 9 | 9.0 | False | False | 0.0 | 2.431
