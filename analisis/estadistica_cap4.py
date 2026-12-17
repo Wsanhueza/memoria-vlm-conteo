@@ -5,7 +5,7 @@ explicabilidad, y escribe dos archivos de salida en esta misma carpeta.
 
 Uso (desde la raíz del repositorio):
     python analisis/estadistica_cap4.py
-    python analisis/estadistica_cap4.py --capture pruebas/Conteo/capture_v2      # CAPTURe re-ejecutado
+    python analisis/estadistica_cap4.py --capture pruebas/capture/capture_v2      # CAPTURe re-ejecutado
     python analisis/estadistica_cap4.py --explic _t70                              # explicabilidad a 70 px
 
 Salida:
@@ -158,7 +158,7 @@ def capture(carpeta_capture):
         rutas = {m: un_archivo(Path(carpeta_capture) / f"detalle_CAPTURe_*{k}*.csv")
                  for m, k in zip(MODELOS, ["InternVL2-1B", "moondream2", "paligemma2-3b", "qwen2vl-2b"])}
     else:
-        rutas = {m: un_archivo(RAIZ / "pruebas/Conteo" / CARPETA_CONTEO[m] / "detalle_CAPTURe_*.csv") for m in MODELOS}
+        rutas = {m: un_archivo(RAIZ / "pruebas/capture" / CARPETA_CONTEO[m] / "detalle_CAPTURe_*.csv") for m in MODELOS}
     d = {m: pd.read_csv(r) for m, r in rutas.items()}
 
     # Validez y parse_fail
@@ -192,7 +192,7 @@ def capture(carpeta_capture):
                 k += 1
 
     # Tabla 4, parser estricto y constante: se reproduce exactamente reparsear_capture.py (mismo orden de remuestreo)
-    rep = cargar_modulo(RAIZ / "pruebas/Conteo/reparseo_capture/reparsear_capture.py", "reparsear_capture")
+    rep = cargar_modulo(RAIZ / "pruebas/capture/reparseo_capture/reparsear_capture.py", "reparsear_capture")
     rng = np.random.default_rng(SEMILLA)
     mem_estricto = {
         "InternVL2-1B": [65, (45.4, 38.8, 51.9), (64.5, 57.9, 71.0), 27, (25.9, 19.7, 33.1), (80.0, 73.1, 86.6)],
@@ -268,7 +268,7 @@ def capture(carpeta_capture):
 
 def tallyqa():
     s = "4.2"
-    d = {m: pd.read_csv(un_archivo(RAIZ / "pruebas/Conteo" / CARPETA_CONTEO[m] / "detalle_TallyQA_*.csv")) for m in MODELOS}
+    d = {m: pd.read_csv(un_archivo(RAIZ / "pruebas/tallyqa" / CARPETA_CONTEO[m] / "detalle_TallyQA_*.csv")) for m in MODELOS}
     mem = {"InternVL2-1B": [(78.8, 72.2, 84.1), 0.81, (63.6, 54.8, 71.7), 0.89],
            "moondream2": [(87.7, 82.1, 91.7), 0.59, (74.4, 65.9, 81.3), 0.76],
            "PaliGemma2-3B": [(75.4, 68.6, 81.1), 1.02, (60.3, 51.4, 68.6), 29.84],
@@ -322,7 +322,7 @@ def tallyqa():
 
 def omnispatial():
     s = "4.3"
-    d = {m: pd.read_csv(un_archivo(RAIZ / "pruebas/razonamiento espacial" / CARPETA_OMNI[m] / "detalle_OmniSpatial_*.csv")) for m in MODELOS}
+    d = {m: pd.read_csv(un_archivo(RAIZ / "pruebas/omnispatial" / CARPETA_OMNI[m] / "detalle_OmniSpatial_*.csv")) for m in MODELOS}
     tracks = ["Geometric_Reasoning", "Motion_Analysis", "Egocentric", "Allocentric"]
     ref = d["InternVL2-1B"]
     iguales = all((d[m].id.values == ref.id.values).all() for m in MODELOS)
@@ -380,7 +380,7 @@ def sintetico():
     d = {}
     for m, pat in [("InternVL2-1B", "InternVL2_1B"), ("moondream2", "moondream2"),
                    ("PaliGemma2-3B", "paligemma2_3b"), ("Qwen2-VL-2B", "qwen2_vl_2b")]:
-        d[m] = pd.read_csv(un_archivo(RAIZ / "pruebas/conteo_benchmark_sintetico" / pat / "detalle_2Dsintetico_*.csv"))
+        d[m] = pd.read_csv(un_archivo(RAIZ / "pruebas/sintetico" / pat / "detalle_2Dsintetico_*.csv"))
     s = "4.6.1"
     for m, mem in [("PaliGemma2-3B", (31, 85.97, 5)), ("Qwen2-VL-2B", (36, 81.4, 3))]:
         x = d[m][d[m].tipo_pregunta == "conteo_general"]
@@ -436,14 +436,14 @@ def sintetico():
 def costo(dcap, dtal, domni, dsin):
     s = "4.5"
     archivos_txt = {
-        "InternVL2-1B": ["pruebas/Conteo/InternVL2_1B/resultados_*.txt", "pruebas/razonamiento espacial/InternVL2_1B/resultados_*.txt",
-                         "pruebas/conteo_benchmark_sintetico/InternVL2_1B/resultados_*.txt"],
-        "moondream2": ["pruebas/Conteo/moondream2/resultados_*.txt", "pruebas/razonamiento espacial/moondream2/resultados_*.txt",
-                       "pruebas/conteo_benchmark_sintetico/moondream2/resultados_*.txt"],
-        "PaliGemma2-3B": ["pruebas/Conteo/paligemma2_3b/resultados_*.txt", "pruebas/razonamiento espacial/paligemma2/resultados_*.txt",
-                          "pruebas/conteo_benchmark_sintetico/paligemma2_3b/resultados_*.txt"],
-        "Qwen2-VL-2B": ["pruebas/Conteo/qwen2_vl_2b/resultados_*.txt", "pruebas/razonamiento espacial/qwen2vl/resultados_*.txt",
-                        "pruebas/conteo_benchmark_sintetico/qwen2_vl_2b/resultados_*.txt"]}
+        "InternVL2-1B": ["pruebas/capture/InternVL2_1B/resultados_*.txt", "pruebas/tallyqa/InternVL2_1B/resultados_*.txt", "pruebas/omnispatial/InternVL2_1B/resultados_*.txt",
+                         "pruebas/sintetico/InternVL2_1B/resultados_*.txt"],
+        "moondream2": ["pruebas/capture/moondream2/resultados_*.txt", "pruebas/tallyqa/moondream2/resultados_*.txt", "pruebas/omnispatial/moondream2/resultados_*.txt",
+                       "pruebas/sintetico/moondream2/resultados_*.txt"],
+        "PaliGemma2-3B": ["pruebas/capture/paligemma2_3b/resultados_*.txt", "pruebas/tallyqa/paligemma2_3b/resultados_*.txt", "pruebas/omnispatial/paligemma2/resultados_*.txt",
+                          "pruebas/sintetico/paligemma2_3b/resultados_*.txt"],
+        "Qwen2-VL-2B": ["pruebas/capture/qwen2_vl_2b/resultados_*.txt", "pruebas/tallyqa/qwen2_vl_2b/resultados_*.txt", "pruebas/omnispatial/qwen2vl/resultados_*.txt",
+                        "pruebas/sintetico/qwen2_vl_2b/resultados_*.txt"]}
     mem_vram = {"InternVL2-1B": (1.8, 2.3), "moondream2": (4.9, 5.2), "PaliGemma2-3B": (6.0, 6.0), "Qwen2-VL-2B": (4.7, 8.5)}
     mem_lat = {"InternVL2-1B": [(3.15, 0.17), (3.14, 0.09), (0.71, 0.04), (1.02, 0.05)],
                "moondream2": [(3.38, 0.29), (2.08, 0.08), (4.94, 0.08), (5.02, 0.02)],
