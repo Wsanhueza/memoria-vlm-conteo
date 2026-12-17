@@ -1,0 +1,21 @@
+grupo,modelo,n,acierto_%,acierto_ic95,de menos_%,exacto_%,de más_%,sin número_%,base_mediana,acierto_base_%
+CAPTURe real,Qwen2-VL-2B,100,4.0,"[1.6, 9.8]",90.0,4.0,6.0,0.0,33,3.0
+CAPTURe real,InternVL2-1B,100,7.0,"[3.4, 13.7]",80.0,7.0,13.0,0.0,33,3.0
+CAPTURe real,moondream2,100,5.0,"[2.2, 11.2]",87.0,5.0,4.0,4.0,33,3.0
+CAPTURe real,PaliGemma2-3B,100,0.0,"[0.0, 3.7]",53.0,0.0,8.0,39.0,33,3.0
+CAPTURe sintético,Qwen2-VL-2B,100,21.0,"[14.2, 30.0]",50.0,21.0,29.0,0.0,10,12.0
+CAPTURe sintético,InternVL2-1B,100,6.0,"[2.8, 12.5]",56.0,6.0,36.0,2.0,10,12.0
+CAPTURe sintético,moondream2,100,11.0,"[6.3, 18.6]",48.0,11.0,2.0,39.0,10,12.0
+CAPTURe sintético,PaliGemma2-3B,100,1.0,"[0.2, 5.4]",28.0,1.0,1.0,70.0,10,12.0
+"Sintético: forma, color y combinado",Qwen2-VL-2B,300,17.7,"[13.8, 22.4]",35.0,17.7,41.7,5.7,5,3.3
+"Sintético: forma, color y combinado",InternVL2-1B,300,9.0,"[6.3, 12.8]",23.0,9.0,67.7,0.3,5,3.3
+"Sintético: forma, color y combinado",moondream2,300,16.7,"[12.9, 21.3]",53.3,16.7,30.0,0.0,5,3.3
+"Sintético: forma, color y combinado",PaliGemma2-3B,300,21.0,"[16.8, 26.0]",67.0,21.0,12.0,0.0,5,3.3
+Sintético: ¿cuántas figuras?,Qwen2-VL-2B,100,21.0,"[14.2, 30.0]",41.0,21.0,38.0,0.0,52,0.0
+Sintético: ¿cuántas figuras?,InternVL2-1B,100,12.0,"[7.0, 19.8]",77.0,12.0,11.0,0.0,52,0.0
+Sintético: ¿cuántas figuras?,moondream2,100,5.0,"[2.2, 11.2]",90.0,5.0,5.0,0.0,52,0.0
+Sintético: ¿cuántas figuras?,PaliGemma2-3B,100,16.0,"[10.1, 24.4]",50.0,16.0,34.0,0.0,52,0.0
+TallyQA,Qwen2-VL-2B,300,81.3,"[76.5, 85.3]",11.3,81.3,7.3,0.0,1,49.7
+TallyQA,InternVL2-1B,300,72.7,"[67.4, 77.4]",10.7,72.7,16.3,0.3,1,49.7
+TallyQA,moondream2,300,82.3,"[77.6, 86.2]",9.3,82.3,8.3,0.0,1,49.7
+TallyQA,PaliGemma2-3B,300,69.3,"[63.9, 74.3]",20.7,69.3,10.0,0.0,1,49.7

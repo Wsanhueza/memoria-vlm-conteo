@@ -380,7 +380,7 @@ def sintetico():
     d = {}
     for m, pat in [("InternVL2-1B", "InternVL2_1B"), ("moondream2", "moondream2"),
                    ("PaliGemma2-3B", "paligemma2_3b"), ("Qwen2-VL-2B", "qwen2_vl_2b")]:
-        d[m] = pd.read_csv(un_archivo(RAIZ / "benchmark_sintetico/pruebas" / pat / "detalle_2Dsintetico_*.csv"))
+        d[m] = pd.read_csv(un_archivo(RAIZ / "pruebas/conteo_benchmark_sintetico" / pat / "detalle_2Dsintetico_*.csv"))
     s = "4.6.1"
     for m, mem in [("PaliGemma2-3B", (31, 85.97, 5)), ("Qwen2-VL-2B", (36, 81.4, 3))]:
         x = d[m][d[m].tipo_pregunta == "conteo_general"]
@@ -437,13 +437,13 @@ def costo(dcap, dtal, domni, dsin):
     s = "4.5"
     archivos_txt = {
         "InternVL2-1B": ["pruebas/Conteo/InternVL2_1B/resultados_*.txt", "pruebas/razonamiento espacial/InternVL2_1B/resultados_*.txt",
-                         "benchmark_sintetico/pruebas/InternVL2_1B/resultados_*.txt"],
+                         "pruebas/conteo_benchmark_sintetico/InternVL2_1B/resultados_*.txt"],
         "moondream2": ["pruebas/Conteo/moondream2/resultados_*.txt", "pruebas/razonamiento espacial/moondream2/resultados_*.txt",
-                       "benchmark_sintetico/pruebas/moondream2/resultados_*.txt"],
+                       "pruebas/conteo_benchmark_sintetico/moondream2/resultados_*.txt"],
         "PaliGemma2-3B": ["pruebas/Conteo/paligemma2_3b/resultados_*.txt", "pruebas/razonamiento espacial/paligemma2/resultados_*.txt",
-                          "benchmark_sintetico/pruebas/paligemma2_3b/resultados_*.txt"],
+                          "pruebas/conteo_benchmark_sintetico/paligemma2_3b/resultados_*.txt"],
         "Qwen2-VL-2B": ["pruebas/Conteo/qwen2_vl_2b/resultados_*.txt", "pruebas/razonamiento espacial/qwen2vl/resultados_*.txt",
-                        "benchmark_sintetico/pruebas/qwen2_vl_2b/resultados_*.txt"]}
+                        "pruebas/conteo_benchmark_sintetico/qwen2_vl_2b/resultados_*.txt"]}
     mem_vram = {"InternVL2-1B": (1.8, 2.3), "moondream2": (4.9, 5.2), "PaliGemma2-3B": (6.0, 6.0), "Qwen2-VL-2B": (4.7, 8.5)}
     mem_lat = {"InternVL2-1B": [(3.15, 0.17), (3.14, 0.09), (0.71, 0.04), (1.02, 0.05)],
                "moondream2": [(3.38, 0.29), (2.08, 0.08), (4.94, 0.08), (5.02, 0.02)],
