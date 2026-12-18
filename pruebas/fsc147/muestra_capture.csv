@@ -1,0 +1,101 @@
+image_file,object,ground_truth,split_fsc147
+2018.jpg,sunglasses,68,test
+2038.jpg,sunglasses,198,test
+2039.jpg,sunglasses,81,test
+2044.jpg,sunglasses,27,test
+213.jpg,balls,169,train
+2332.jpg,bricks,69,train
+2399.jpg,bricks,169,train
+2403.jpg,bricks,68,train
+2415.jpg,cups,17,train
+2416.jpg,cups,38,train
+2435.jpg,cups,22,train
+2452.jpg,windows,40,train
+2453.jpg,windows,49,train
+2465.jpg,windows,23,train
+2480.jpg,windows,381,train
+270.jpg,candles,33,train
+2858.jpg,chairs,131,val
+2861.jpg,chairs,40,val
+3042.jpg,mini blinds,10,train
+3271.jpg,finger foods,21,test
+3306.jpg,cupcake tray,16,train
+3399.jpg,bread rolls,24,train
+3437.jpg,polka dots,501,val
+3540.jpg,chicken wings,28,val
+3617.jpg,gemstones,12,train
+3662.jpg,toilet paper rolls,10,val
+3664.jpg,toilet paper rolls,50,val
+3674.jpg,toilet paper rolls,33,val
+3778.jpg,donuts tray,12,val
+3948.jpg,candles,39,train
+3954.jpg,candles,17,train
+3974.jpg,candles,24,train
+4044.jpg,beads,115,train
+4124.jpg,mosaic tiles,144,train
+4133.jpg,mosaic tiles,150,train
+4160.jpg,macarons,229,train
+4236.jpg,cupcake tray,24,train
+4248.jpg,cupcake tray,12,train
+4258.jpg,cupcake tray,12,train
+4266.jpg,cupcake tray,12,train
+4267.jpg,cupcake tray,12,train
+4268.jpg,cupcake tray,8,train
+4280.jpg,cupcake tray,12,train
+4296.jpg,green peas,32,test
+4477.jpg,tomatoes,48,train
+49.jpg,tomatoes,18,train
+5174.jpg,candles,9,train
+5202.jpg,donuts tray,12,val
+5272.jpg,beads,49,train
+5321.jpg,candles,20,train
+5365.jpg,marbles,9,test
+5367.jpg,marbles,150,test
+5394.jpg,mosaic tiles,18,train
+5446.jpg,cupcake tray,12,train
+5455.jpg,cupcake tray,9,train
+5523.jpg,jade stones,27,train
+5568.jpg,finger foods,30,test
+5580.jpg,marbles,42,test
+5629.jpg,beads,43,train
+5743.jpg,polka dots,270,val
+5869.jpg,grapes,32,val
+5977.jpg,bread rolls,12,train
+6016.jpg,cupcake tray,8,train
+6037.jpg,candles,9,train
+6043.jpg,keyboard keys,102,test
+6053.jpg,keyboard keys,108,test
+6124.jpg,cars,73,train
+6243.jpg,apples,24,test
+6311.jpg,roof tiles,27,train
+6318.jpg,roof tiles,16,train
+6435.jpg,beads,19,train
+6775.jpg,shirts,191,val
+6789.jpg,windows,171,train
+6810.jpg,nail polish,40,test
+6972.jpg,roof tiles,134,train
+7023.jpg,keyboard keys,78,test
+7024.jpg,flower pots,68,val
+7068.jpg,mini blinds,25,train
+7080.jpg,comic books,25,test
+7085.jpg,bowls,16,train
+7124.jpg,flower pots,49,val
+7129.jpg,keyboard keys,104,test
+7148.jpg,chairs,67,val
+7192.jpg,carrom board pieces,19,test
+7308.jpg,shirts,186,val
+7316.jpg,flower pots,68,val
+7374.jpg,spoon,36,train
+7407.jpg,roof tiles,152,train
+7429.jpg,pencils,24,train
+7454.jpg,roof tiles,197,train
+7456.jpg,pencils,24,train
+7549.jpg,flower pots,76,val
+7628.jpg,windows,62,train
+7629.jpg,oranges,437,train
+7665.jpg,apples,33,test
+789.jpg,cups,22,train
+791.jpg,cups,12,train
+862.jpg,books,15,val
+886.jpg,plates,59,train
+990.jpg,watches,111,test
