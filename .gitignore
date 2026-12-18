@@ -1,6 +1,8 @@
 # archivos excluidos del repositorio
-dataset/
 pruebas.zip
+dataset/*
+!dataset/*.py
+!dataset/*.ipynb
 _tmp_claude/
 Claude outputs/
 memoria, pressentaciones de avance, bibliografia y otros/

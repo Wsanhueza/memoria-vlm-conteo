@@ -86,7 +86,7 @@ Parámetros de generación tal como están en los notebooks:
 
 | Benchmark | Instrucción de formato al final del prompt | Tope de tokens | Tiempo máximo por pregunta |
 |---|---|---|---|
-| CAPTURe | "Respond with only the integer number." | 32 | 180 s |
+| CAPTURe | "Respond with only the integer number, no other words." | 32 | 180 s |
 | TallyQA | "Respond with only the integer number, no other words." | 32 | 30–60 s según el modelo |
 | OmniSpatial | "Answer with a single letter: A, B, C, or D." | 64 | 45–60 s según el modelo |
 | Sintético | ninguna (la pregunta del `dataset.json` tal cual) | 64 | 30–60 s según el modelo |
@@ -94,7 +94,8 @@ Parámetros de generación tal como están en los notebooks:
 ### 4.2 CAPTURe: prompt actual y corridas anteriores
 
 Los notebooks de CAPTURe piden solo el número: al prompt del paper se le agregó
-"Respond with only the integer number." y el tope es de 32 tokens. En el subset sintético, la frase
+"Respond with only the integer number, no other words." (la misma instrucción de TallyQA) y el
+tope es de 32 tokens. En el subset sintético, la frase
 del paper que pedía describir el patrón antes de contar ("First, state what the pattern is, then
 give your final count.") se reemplazó por esa misma instrucción. Esta versión todavía no se corre.
 
@@ -169,7 +170,7 @@ carpeta tiene su `info_corrida.json` con la revisión del modelo, las versiones 
 
 - Las cifras de CAPTURe (v1 y v2) son de prompts anteriores; hay que volver a correr CAPTURe con
   el prompt actual. Mientras tanto, el notebook de figuras lee la v2.
-- La instrucción de formato no es igual en todos los benchmarks (ver la tabla de 4.1).
+- El sintético todavía no tiene instrucción de formato (ver la tabla de 4.1).
 
 - Los resultados del sintético son del lote v1 (400 preguntas), cuyo zip ya no está en el
   repositorio. El lote v2 está en el repositorio, pero todavía no se evalúa con los 4 modelos.
