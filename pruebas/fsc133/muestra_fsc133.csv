@@ -1,0 +1,204 @@
+image_file,estrato,clase_fsc133,objeto,ground_truth,split,uso
+999.jpg,7-15,watches,watches,14,test,muestra
+3112.jpg,7-15,crab cakes,crab cakes,10,test,muestra
+5021.jpg,7-15,birds,crows,10,train,muestra
+2538.jpg,7-15,spoon,spoons,8,train,muestra
+4503.jpg,7-15,goats,goats,11,train,muestra
+3346.jpg,7-15,onion rings,onion rings,8,train,muestra
+1968.jpg,7-15,bottle caps,bottle caps,13,val,muestra
+4856.jpg,7-15,watermelon,watermelons,15,train,muestra
+4159.jpg,7-15,macarons,macarons,14,train,muestra
+3696.jpg,7-15,candy pieces,pink desserts garnished with candy pieces,8,test,muestra
+4224.jpg,7-15,biscuits,biscuits,15,train,muestra
+2982.jpg,7-15,jeans,jeans,13,train,muestra
+2051.jpg,7-15,sunglasses,sunglasses,15,test,muestra
+4140.jpg,7-15,supermarket shelf,supermarket shelves,8,train,muestra
+4588.jpg,7-15,kiwis,kiwis,8,val,muestra
+2313.jpg,7-15,camels,camels,8,val,muestra
+2637.jpg,7-15,cement bags,cement bags,10,train,muestra
+7664.jpg,7-15,zebras,zebras,14,train,muestra
+2868.jpg,7-15,chairs,chairs,13,val,muestra
+2902.jpg,7-15,shirts,shirts,14,val,muestra
+5123.jpg,7-15,ice cream,packages of ice cream,14,train,muestra
+2491.jpg,7-15,lipstick,lipsticks,11,train,muestra
+6582.jpg,7-15,oranges,oranges,9,train,muestra
+4275.jpg,7-15,cupcake tray,slots in the cupcake tray,12,train,muestra
+5572.jpg,7-15,marbles,marbles,9,test,muestra
+4101.jpg,7-15,oyster shells,oyster shells,10,val,muestra
+744.jpg,7-15,ants,ants,8,val,muestra
+4032.jpg,7-15,beads,beads,12,train,muestra
+5164.jpg,7-15,candles,candles,10,train,muestra
+6306.jpg,7-15,pills,pills,11,val,muestra
+6856.jpg,7-15,legos,legos,15,test,muestra
+3509.jpg,7-15,m&m pieces,m&m pieces,10,train,muestra
+922.jpg,7-15,skateboard,skateboards,8,val,muestra
+2680.jpg,7-15,go game,go game pieces,10,train,muestra
+5646.jpg,7-15,cotton balls,cotton balls,13,train,muestra
+4405.jpg,7-15,hot air balloons,hot air balloons,12,test,muestra
+5931.jpg,7-15,eggs,eggs,9,test,muestra
+3789.jpg,7-15,kidney beans,kidney beans,8,train,muestra
+4495.jpg,7-15,skis,skis,10,test,muestra
+3992.jpg,7-15,goldfish snack,goldfish snack pieces,8,train,muestra
+3620.jpg,7-15,gemstones,gemstones,8,train,muestra
+244.jpg,7-15,grapes,grapes,12,val,muestra
+6107.jpg,7-15,chicken wings,chicken wings,15,val,muestra
+6204.jpg,7-15,coins,coins,14,train,muestra
+271.jpg,7-15,oysters,oysters,9,val,muestra
+904.jpg,7-15,comic books,comic books,12,test,muestra
+2209.jpg,7-15,apples,apples,11,test,muestra
+3622.jpg,7-15,kitchen towels,kitchen towels,9,train,muestra
+3826.jpg,7-15,cupcakes,cupcakes,12,train,muestra
+4965.jpg,7-15,tree logs,tree logs,15,test,muestra
+6308.jpg,16-30,birthday candles,birthday candles,23,train,muestra
+3111.jpg,16-30,crab cakes,crab cakes,20,test,muestra
+996.jpg,16-30,watches,watches,18,test,muestra
+5590.jpg,16-30,marbles,marbles,17,test,muestra
+6329.jpg,16-30,roof tiles,roof tiles,25,train,muestra
+6304.jpg,16-30,pills,pills,17,val,muestra
+5607.jpg,16-30,macarons,macarons,16,train,muestra
+6823.jpg,16-30,bottles,sauce bottles,23,train,muestra
+5197.jpg,16-30,pearls,pearls,25,train,muestra
+4180.jpg,16-30,cotton balls,cotton balls,30,train,muestra
+6725.jpg,16-30,flowers,flowers,20,val,muestra
+3106.jpg,16-30,naan bread,naan bread,19,train,muestra
+7700.jpg,16-30,legos,legos,30,test,muestra
+3407.jpg,16-30,nuts,nuts,17,train,muestra
+2406.jpg,16-30,horses,horses,17,val,muestra
+3942.jpg,16-30,candles,candles,21,train,muestra
+6890.jpg,16-30,cassettes,cassettes,16,train,muestra
+4126.jpg,16-30,mosaic tiles,mosaic tiles,24,train,muestra
+2225.jpg,16-30,apples,apples,19,test,muestra
+2343.jpg,16-30,bricks,bricks,27,train,muestra
+3611.jpg,16-30,ice cream,packages of ice cream,24,train,muestra
+5138.jpg,16-30,jade stones,jade stones,16,train,muestra
+4060.jpg,16-30,matches,matches,23,train,muestra
+7258.jpg,16-30,shirts,shirts,20,val,muestra
+3444.jpg,16-30,instant noodles,packages of instant noodles,28,train,muestra
+6158.jpg,16-30,tomatoes,tomatoes,30,train,muestra
+2943.jpg,16-30,stamps,stamps,29,test,muestra
+6343.jpg,16-30,biscuits,biscuits,18,train,muestra
+7451.jpg,16-30,cement bags,cement bags,30,train,muestra
+4309.jpg,16-30,clams,clams,20,train,muestra
+1951.jpg,16-30,bottle caps,bottle caps,19,val,muestra
+4595.jpg,16-30,kiwis,kiwis,16,val,muestra
+5239.jpg,16-30,cupcakes,cupcakes,16,train,muestra
+2898.jpg,16-30,caps,caps,20,train,muestra
+3663.jpg,16-30,toilet paper rolls,toilet paper rolls,17,val,muestra
+7532.jpg,16-30,fresh cut,packages of fresh cut fruit,20,val,muestra
+794.jpg,16-30,people,people,23,train,muestra
+5934.jpg,16-30,eggs,eggs,17,test,muestra
+3695.jpg,16-30,candy pieces,candy pieces,16,test,muestra
+4772.jpg,16-30,balls,balls,16,train,muestra
+1061.jpg,16-30,sheep,sheep,22,test,muestra
+3623.jpg,16-30,kitchen towels,kitchen towels,28,train,muestra
+4493.jpg,16-30,skis,skis,18,test,muestra
+3700.jpg,16-30,spring rolls,spring rolls,20,train,muestra
+720.jpg,16-30,shoes,individual shoes,18,train,muestra
+6975.jpg,16-30,stapler pins,stapler pins,20,train,muestra
+4960.jpg,16-30,tree logs,tree logs,29,test,muestra
+2033.jpg,16-30,sunglasses,sunglasses,20,test,muestra
+3792.jpg,16-30,kidney beans,kidney beans,20,train,muestra
+4861.jpg,16-30,penguins,penguins,26,train,muestra
+7265.jpg,31-60,flowers,flowers,42,val,muestra
+3341.jpg,31-60,sea shells,sea shells,36,test,muestra
+3230.jpg,31-60,kidney beans,kidney beans,56,train,muestra
+7474.jpg,31-60,elephants,elephants,36,test,muestra
+3574.jpg,31-60,chicken wings,chicken wings,42,val,muestra
+3116.jpg,31-60,bees,bees,35,train,muestra
+2525.jpg,31-60,spoon,spoons,44,train,muestra
+2065.jpg,31-60,cows,cows,50,train,muestra
+2474.jpg,31-60,windows,windows,45,train,muestra
+3709.jpg,31-60,chewing gum pieces,chewing gum pieces,31,train,muestra
+6317.jpg,31-60,roof tiles,roof tiles,58,train,muestra
+2174.jpg,31-60,apples,apples,41,test,muestra
+2391.jpg,31-60,bricks,bricks,47,train,muestra
+4917.jpg,31-60,strawberries,strawberries,37,test,muestra
+7527.jpg,31-60,eggs,eggs,47,test,muestra
+5048.jpg,31-60,polka dots,polka dots,39,val,muestra
+919.jpg,31-60,skateboard,skateboards,32,val,muestra
+4313.jpg,31-60,clams,clams,51,train,muestra
+5151.jpg,31-60,toilet paper rolls,toilet paper rolls,32,val,muestra
+3934.jpg,31-60,potatoes,potatoes,40,train,muestra
+3168.jpg,31-60,bread rolls,buns,40,train,muestra
+6557.jpg,31-60,birds,pigeons,55,train,muestra
+5493.jpg,31-60,nuts,nuts,48,train,muestra
+7624.jpg,31-60,cartridges,cartridges,53,train,muestra
+7440.jpg,31-60,legos,legos,32,test,muestra
+2605.jpg,31-60,bottles,alcohol bottles,34,train,muestra
+4770.jpg,31-60,balls,balls,40,train,muestra
+3694.jpg,31-60,candy pieces,candy pieces,34,test,muestra
+2316.jpg,31-60,camels,camels,58,val,muestra
+7336.jpg,31-60,cars,cars,56,train,muestra
+7310.jpg,31-60,people,people,35,train,muestra
+3348.jpg,31-60,onion rings,onion rings,35,train,muestra
+4228.jpg,31-60,croissants,croissants,33,train,muestra
+7209.jpg,31-60,flower pots,flower pots,40,val,muestra
+7537.jpg,31-60,milk cartons,milk cartons,39,val,muestra
+5582.jpg,31-60,marbles,marbles,47,test,muestra
+4108.jpg,31-60,oyster shells,oyster shells,49,val,muestra
+3615.jpg,31-60,ice cream,packages of ice cream,35,train,muestra
+4744.jpg,31-60,peaches,peaches,41,val,muestra
+6383.jpg,31-60,beads,beads,41,train,muestra
+5788.jpg,31-60,cupcake tray,cupcakes on the dress,37,train,muestra
+1976.jpg,31-60,bottle caps,bottle caps,32,val,muestra
+3105.jpg,31-60,naan bread,naan bread,35,train,muestra
+7261.jpg,31-60,caps,caps,40,train,muestra
+3152.jpg,31-60,gemstones,gemstones,58,train,muestra
+3321.jpg,31-60,green peas,green peas,49,test,muestra
+7528.jpg,31-60,jeans,jeans,35,train,muestra
+4587.jpg,31-60,kiwis,kiwis,33,val,muestra
+4154.jpg,31-60,macarons,macarons,36,train,muestra
+4526.jpg,31-60,bananas,bananas,53,train,muestra
+7597.jpg,61-150,bottles,alcohol bottles,147,train,muestra
+4288.jpg,61-150,green peas,green peas,118,test,muestra
+5908.jpg,61-150,grapes,grapes,116,val,muestra
+3808.jpg,61-150,crayons,crayons,64,train,muestra
+7155.jpg,61-150,flower pots,flower pots,69,val,muestra
+4407.jpg,61-150,hot air balloons,hot air balloons,69,test,muestra
+2636.jpg,61-150,cement bags,cement bags,67,train,muestra
+7069.jpg,61-150,chairs,chairs,142,val,muestra
+3633.jpg,61-150,jade stones,jade stones,62,train,muestra
+7637.jpg,61-150,watches,watches,67,test,muestra
+2958.jpg,61-150,fishes,fishes,149,train,muestra
+2398.jpg,61-150,bricks,bricks,72,train,muestra
+7535.jpg,61-150,elephants,elephants,107,test,muestra
+3986.jpg,61-150,goldfish snack,goldfish snack pieces,88,train,muestra
+7655.jpg,61-150,ants,ants,72,val,muestra
+6253.jpg,61-150,apples,apples,74,test,muestra
+7056.jpg,61-150,deers,deer,77,test,muestra
+3753.jpg,61-150,pearls,pearls,138,train,muestra
+7174.jpg,61-150,legos,legos,96,test,muestra
+4085.jpg,61-150,marbles,marbles,86,test,muestra
+6880.jpg,61-150,biscuits,biscuits,106,train,muestra
+5484.jpg,61-150,nuts,nuts,147,train,muestra
+7399.jpg,61-150,cartridges,cartridges,91,train,muestra
+48.jpg,61-150,tomatoes,tomatoes,75,train,muestra
+5992.jpg,61-150,lipstick,lipsticks,77,train,muestra
+6987.jpg,61-150,straws,straws,64,train,muestra
+3883.jpg,61-150,beads,beads,66,train,muestra
+4125.jpg,61-150,mosaic tiles,mosaic tiles,69,train,muestra
+5316.jpg,61-150,candles,candles,80,train,muestra
+2654.jpg,61-150,bowls,bowls,77,train,muestra
+909.jpg,61-150,comic books,comic books,62,test,muestra
+2903.jpg,61-150,shirts,shirts,69,val,muestra
+1949.jpg,61-150,bottle caps,bottle caps,150,val,muestra
+2041.jpg,61-150,sunglasses,sunglasses,88,test,muestra
+7266.jpg,61-150,pills,pills,118,val,muestra
+6597.jpg,61-150,pencils,pencils,61,train,muestra
+4165.jpg,61-150,sausages,sausages,104,val,muestra
+7339.jpg,61-150,pens,markers,104,train,muestra
+1537.jpg,61-150,keyboard keys,keyboard keys,110,test,muestra
+4604.jpg,61-150,kiwis,kiwis,87,val,muestra
+7667.jpg,61-150,cassettes,cassettes,72,train,muestra
+3435.jpg,61-150,polka dots,polka dots,116,val,muestra
+6996.jpg,61-150,eggs,eggs,89,test,muestra
+3609.jpg,61-150,ice cream,packages of ice cream,69,train,muestra
+6818.jpg,61-150,roof tiles,roof tiles,128,train,muestra
+4779.jpg,61-150,balls,balls,92,train,muestra
+4263.jpg,61-150,cupcake tray,empty cupcake slots in the cupcake tray,117,train,muestra
+5648.jpg,61-150,cotton balls,cotton balls,61,train,muestra
+3495.jpg,61-150,kidney beans,red beans,107,train,muestra
+6998.jpg,61-150,stapler pins,stapler pins,84,train,muestra
+4113.jpg,calentamiento,finger foods,finger foods,37,test,calentamiento
+4663.jpg,calentamiento,birds,geese,24,train,calentamiento
+5028.jpg,calentamiento,bread rolls,bread rolls,8,train,calentamiento

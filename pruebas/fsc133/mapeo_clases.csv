@@ -1,0 +1,33 @@
+clase_fsc133,imagenes,accion,objeto_prompt,fuente,nota
+apples,219,por_imagen,apples (218); caramel apples (1),"FSC-147-D (Amini-Naieni et al., 2023)",FSC-147-D describe distinto según la imagen: se usa la descripción de cada imagen
+balls,40,por_imagen,balls (37); balls of yarn (1); poker balls (1); tennis balls (1),"FSC-147-D (Amini-Naieni et al., 2023)",FSC-147-D describe distinto según la imagen: se usa la descripción de cada imagen
+birds,784,por_imagen,geese (205); cranes (141); pigeons (107); flamingos (100); birds (83); seagulls (74); crows (68); swans (6),"FSC-147-D (Amini-Naieni et al., 2023)",FSC-147-D describe distinto según la imagen: se usa la descripción de cada imagen
+bottles,86,por_imagen,alcohol bottles (70); sauce bottles (15); bottles (1),"FSC-147-D (Amini-Naieni et al., 2023)",FSC-147-D describe distinto según la imagen: se usa la descripción de cada imagen
+bread rolls,159,por_imagen,bread rolls (118); buns (28); cinnamon buns (6); baguette rolls (5); cinnamon rolls (2),"FSC-147-D (Amini-Naieni et al., 2023)",FSC-147-D describe distinto según la imagen: se usa la descripción de cada imagen
+candy pieces,5,por_imagen,candy pieces (3); pink desserts garnished with candy pieces (1); round desserts decorated with colorful candy pieces (1),"FSC-147-D (Amini-Naieni et al., 2023)",FSC-147-D describe distinto según la imagen: se usa la descripción de cada imagen
+cereals,16,por_imagen,cereals (12); cereal boxes (4),"FSC-147-D (Amini-Naieni et al., 2023)",FSC-147-D describe distinto según la imagen: se usa la descripción de cada imagen
+chopstick,6,mapear,chopsticks,"FSC-147-D (Amini-Naieni et al., 2023)",FSC-147-D da una sola descripción para toda la clase
+cupcake tray,115,por_imagen,cupcakes in the cupcake tray (46); empty cupcake slots in the cupcake tray (22); slots in the cupcake tray (16); cupcakes in the cupcake trays (4); cupcakes (3); cupcake holders (2); empty slots in the cupcake tray (2); cupcake slots in the cupcake tray (2); empty cupcake holders in the metal cupcake tray (2); cupcakes in or around the cupcake tray (1); cones in the cupcake tray (1); cupcake slots in the cupcake trays (1); empty cupcake holders in the two cupcake trays (1); cupcake slots in the metal cupcake tray (1); cupcakes on the dress (1); empty cupcake holders in the cupcake tray (1); cupcake slots (1); stacked cupcakes (1); heart-shaped cupcake holders (1); cupcake holders of the cupcake tray (1); empty cupcake slots in the tray (1); plants in the cupcake tray (1); empty cupcake holders in the metal tray (1); cupcake spots in the tray (1); cupcake slots in the blue cupcake tray (1),"FSC-147-D (Amini-Naieni et al., 2023)",FSC-147-D describe distinto según la imagen: se usa la descripción de cada imagen
+deers,19,por_imagen,deer (10); deers (9),"FSC-147-D (Amini-Naieni et al., 2023)",FSC-147-D describe distinto según la imagen: se usa la descripción de cada imagen
+donuts tray,48,por_imagen,donuts in the donut tray (46); donuts (2),"FSC-147-D (Amini-Naieni et al., 2023)",FSC-147-D describe distinto según la imagen: se usa la descripción de cada imagen
+eggs,62,por_imagen,eggs (61); egg slices (1),"FSC-147-D (Amini-Naieni et al., 2023)",FSC-147-D describe distinto según la imagen: se usa la descripción de cada imagen
+fresh cut,11,mapear,packages of fresh cut fruit,"FSC-147-D (Amini-Naieni et al., 2023)",FSC-147-D da una sola descripción para toda la clase
+go game,24,mapear,go game pieces,"FSC-147-D (Amini-Naieni et al., 2023)",FSC-147-D da una sola descripción para toda la clase
+goldfish snack,10,mapear,goldfish snack pieces,"FSC-147-D (Amini-Naieni et al., 2023)",FSC-147-D da una sola descripción para toda la clase
+ice cream,14,por_imagen,packages of ice cream (13); cups of ice cream (1),"FSC-147-D (Amini-Naieni et al., 2023)",FSC-147-D describe distinto según la imagen: se usa la descripción de cada imagen
+instant noodles,3,mapear,packages of instant noodles,"FSC-147-D (Amini-Naieni et al., 2023)",FSC-147-D da una sola descripción para toda la clase
+kidney beans,57,por_imagen,kidney beans (48); red beans (9),"FSC-147-D (Amini-Naieni et al., 2023)",FSC-147-D describe distinto según la imagen: se usa la descripción de cada imagen
+lipstick,66,mapear,lipsticks,"FSC-147-D (Amini-Naieni et al., 2023)",FSC-147-D da una sola descripción para toda la clase
+mini blinds,68,excluir,,revisión visual,"El conteo (p. ej. 27 en una foto con 2 persianas) son las láminas, no las persianas; FSC-147-D no lo reformula."
+nail polish,30,mapear,bottles of nail polish,"FSC-147-D (Amini-Naieni et al., 2023)",FSC-147-D da una sola descripción para toda la clase
+nuts,93,por_imagen,nuts (53); cashew nuts (40),"FSC-147-D (Amini-Naieni et al., 2023)",FSC-147-D describe distinto según la imagen: se usa la descripción de cada imagen
+pens,125,por_imagen,pens (91); markers (34),"FSC-147-D (Amini-Naieni et al., 2023)",FSC-147-D describe distinto según la imagen: se usa la descripción de cada imagen
+plates,36,por_imagen,plates (35); bowls (1),"FSC-147-D (Amini-Naieni et al., 2023)",FSC-147-D describe distinto según la imagen: se usa la descripción de cada imagen
+potato chips,4,por_imagen,potato chips (2); potato chip packages (1); potato chip bags (1),"FSC-147-D (Amini-Naieni et al., 2023)",FSC-147-D describe distinto según la imagen: se usa la descripción de cada imagen
+shoes,44,por_imagen,shoes (43); individual shoes (1),"FSC-147-D (Amini-Naieni et al., 2023)",FSC-147-D describe distinto según la imagen: se usa la descripción de cada imagen
+skateboard,19,mapear,skateboards,"FSC-147-D (Amini-Naieni et al., 2023)",FSC-147-D da una sola descripción para toda la clase
+spoon,28,mapear,spoons,"FSC-147-D (Amini-Naieni et al., 2023)",FSC-147-D da una sola descripción para toda la clase
+strawberries,169,por_imagen,strawberries (160); strawberry slices (3); strawberries covered in white or dark chocolate (2); chocolate strawberries (1); strawberries in the bowl (1); sliced strawberries in the bowl (1); strawberries covered in chocolate (1),"FSC-147-D (Amini-Naieni et al., 2023)",FSC-147-D describe distinto según la imagen: se usa la descripción de cada imagen
+sunglasses,62,por_imagen,sunglasses (56); glasses (6),"FSC-147-D (Amini-Naieni et al., 2023)",FSC-147-D describe distinto según la imagen: se usa la descripción de cada imagen
+supermarket shelf,1,mapear,supermarket shelves,"FSC-147-D (Amini-Naieni et al., 2023)",FSC-147-D da una sola descripción para toda la clase
+watermelon,11,mapear,watermelons,"FSC-147-D (Amini-Naieni et al., 2023)",FSC-147-D da una sola descripción para toda la clase
