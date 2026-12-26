@@ -11,5 +11,10 @@ __pycache__/
 ~$*
 pruebas/explicabilidad/conjunto_v2/
 
+# benchmark sintético revisado: se regenera idéntico con python benchmark_sintetico/2D_rev.py
+benchmark_sintetico/benchmark_2d_sintetico_rev/
+benchmark_sintetico/benchmark_2d_sintetico_rev.zip
+benchmark_sintetico/muestra_visual_rev.png
+
 # credenciales locales (la plantilla .env.example sí se sube)
 .env
