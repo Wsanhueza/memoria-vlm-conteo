@@ -3,195 +3,237 @@
 Memoria de título, Ingeniería Civil Informática, Universidad Técnica Federico Santa María.
 Autor: Walter Sanhueza. Profesor guía: Rodrigo Verschae.
 
-Este repositorio evalúa cuatro modelos de visión y lenguaje (VLM) de 1 a 3B parámetros, sin
-ajuste fino (*zero-shot*), en conteo visual y, de forma secundaria, en razonamiento espacial.
-Incluye un benchmark sintético propio y una fase exploratoria de explicabilidad sobre moondream2.
+Este repositorio evalúa cuatro modelos de visión y lenguaje (VLM) de 1 a 3B parámetros, sin ajuste
+fino (*zero-shot*), en conteo visual. Usa cuatro benchmarks de conteo (dos de fotos reales, uno con
+oclusión y uno sintético propio) y una fase exploratoria de explicabilidad sobre moondream2. La
+pregunta de investigación y las hipótesis están en [`HIPOTESIS.md`](HIPOTESIS.md).
 
-Este README describe el estado de la rama `develop`. Las cifras de resultados están en la memoria,
-no aquí.
+Este README describe el estado de la rama `develop`. Las cifras de resultados van en la memoria, no aquí.
+
+**Estado actual:** los 16 notebooks de conteo (4 modelos × 4 benchmarks) están listos y comparten el
+mismo protocolo (sección 3). Falta correrlos en Colab Pro con GPU L4.
 
 ---
 
 ## 1. Modelos
 
-| Modelo | Parámetros | Componentes | Checkpoint en Hugging Face |
-|---|---|---|---|
-| moondream2 | 1,9B | SigLIP + Phi-1.5 | `vikhyatk/moondream2` (revisión `2025-06-21`) |
-| Qwen2-VL-2B-Instruct | 2B | ViT de resolución dinámica + Qwen2-1.5B | `Qwen/Qwen2-VL-2B-Instruct` |
-| InternVL3.5-1B-HF | 1,1B | InternViT-300M + LLM de la familia Qwen3 | `OpenGVLab/InternVL3_5-1B-HF` (revisión `9191dbcc…`) |
-| InternVL2-1B (se reemplaza) | 1B | InternViT-300M + Qwen2-0.5B | `OpenGVLab/InternVL2-1B` |
-| PaliGemma2-3B-mix-448 | 3B | SigLIP + Gemma2 | `google/paligemma2-3b-mix-448` (acceso restringido) |
+Los cuatro se usan *zero-shot* y con la revisión del checkpoint fijada.
+
+| Modelo | Parámetros | Componentes | Checkpoint en Hugging Face | Revisión | `transformers` |
+|---|---|---|---|---|---|
+| moondream2 | 1,9B | SigLIP + Phi-1.5 | `vikhyatk/moondream2` | `9a7d4024…` (2025-06-21) | 4.57.6 |
+| Qwen2-VL-2B-Instruct | 2B | ViT de resolución dinámica + Qwen2-1.5B | `Qwen/Qwen2-VL-2B-Instruct` | `1860c46f…` | 4.46.2 |
+| InternVL3.5-1B-HF | 1,1B | InternViT-300M + LLM de la familia Qwen3 | `OpenGVLab/InternVL3_5-1B-HF` | `9191dbcc…` | ≥ 4.52.1 (la de Colab; probado con 5.24.1) |
+| PaliGemma2-3B-mix-448 | 3B | SigLIP + Gemma2 | `google/paligemma2-3b-mix-448` (acceso restringido) | `1406c92e…` | 4.46.2 |
+
+Cómo entra la imagen en cada modelo:
+
+- **moondream2:** usa `trust_remote_code`. Cada imagen se codifica una vez con `encode_image()` y se consulta
+  con `query()`. Entrega 729 tokens de imagen al LLM; lo que varía con la imagen es el número de recortes,
+  que se guarda en `n_crops`.
+- **Qwen2-VL-2B:** resolución dinámica. El número de tokens de imagen depende del tamaño de la imagen.
+- **InternVL3.5-1B-HF:** `AutoProcessor` + `AutoModelForImageTextToText`, sin `trust_remote_code`. El procesador
+  corta la imagen en mosaicos de 448 px (hasta 12, más una miniatura); se deja así por defecto y el número
+  de mosaicos se guarda en `mosaicos`.
+- **PaliGemma2-3B-mix-448:** imagen reescalada a 448 × 448, que produce 1.024 tokens de imagen fijos (32 × 32
+  parches de 14 px). Necesita aceptar la licencia en Hugging Face y un
+  token (ver sección 8).
 
 ## 2. Benchmarks
 
-| Benchmark | Qué mide | Muestra evaluada | Carpeta |
+| Benchmark | Qué mide | Muestra | Carpeta |
 |---|---|---|---|
-| CAPTURe (Pothiraj et al., 2025) | Conteo con oclusión: parte de la imagen va tapada por una caja negra | 100 preguntas reales + 100 sintéticas, semilla 42 | `pruebas/capture/` |
-| FSC-147 (Ranjan et al., 2021) | Conteo en fotos reales sin oclusión: las originales de las imágenes reales de CAPTURe | Las 100 originales de la muestra de CAPTURe real (`pruebas/fsc147/muestra_capture.csv`) | `pruebas/fsc147/` |
-| TallyQA (Acharya, Kafle y Kanan, 2019) | Conteo en fotos reales ("How many…?"), preguntas simples y complejas | 300 preguntas, semilla 42 | `pruebas/tallyqa/` |
-| OmniSpatial (Jia et al., 2025) | Razonamiento espacial, opción múltiple | 4 subtipos (`Geometric_Reasoning`, `Motion_Analysis`, `Egocentric`, `Allocentric`), no el benchmark completo | `pruebas/omnispatial/` |
-| Sintético 2D (propio) | Conteo de figuras geométricas con la cantidad controlada; 4 tipos de pregunta (`conteo_general`, `conteo_forma`, `conteo_color`, `conteo_combinado`) | Lote v1 de 400 preguntas | generador en `benchmark_sintetico/`, pruebas en `pruebas/sintetico/` |
+| TallyQA (Acharya, Kafle y Kanan, 2019) | Conteo en fotos reales ("How many…?"), preguntas simples y complejas | 300 preguntas del `test.json` oficial, estratificadas por `issimple`, semilla 42 | `pruebas/tallyqa/` |
+| CAPTURe (Pothiraj et al., 2025) | Conteo con oclusión: una caja negra tapa parte de la imagen | 100 reales + 100 sintéticas, semilla 42 | `pruebas/capture/` |
+| FSC-133 (Hobley y Prisacariu, 2022) | Conteo en fotos reales de objetos densos, sin oclusión | 200 imágenes con 7–150 objetos, en 4 estratos | `pruebas/fsc133/` |
+| Sintético 2D revisado (propio) | Conteo de figuras planas con cantidad, distractores y tamaño controlados | 525 imágenes, semilla 42 | `benchmark_sintetico/2D_rev.py` y `pruebas/sintetico_rev/` |
+| Explicabilidad (exploratoria) | Si la respuesta de moondream2 depende de las figuras presentes | 120 preguntas sintéticas, con figuras de 35 px y de 70 px | `pruebas/explicabilidad/` |
 
-## 3. Estructura del repositorio
+### 2.1 TallyQA
+
+Preguntas del `test.json` oficial (repositorio `manoja328/tallyqa`) con imágenes de Visual Genome. El
+notebook descarga los datos. La pregunta original se usa tal cual, más el sufijo común.
+
+### 2.2 CAPTURe
+
+Los notebooks descargan el dataset desde Hugging Face (`atinp/CAPTURe`). La muestra es la misma de siempre:
+`df.sample(random_state=42)`, 100 filas reales y 100 sintéticas.
+
+- **Real:** *"Count the exact number of {object} in the image. Assume the pattern of {object} continues
+  behind any black box. Provide the total number of {object} as if the black box were not there."* + sufijo.
+- **Sintético:** *"Your task is to count objects in the image. Assume the pattern of {color} {shape}s
+  continues behind the black box."* + sufijo. Es la frase del paper sin la instrucción de describir el patrón.
+- **Objeto del prompt en las reales:** es la descripción de FSC-147-D de cada imagen (Amini-Naieni et al.,
+  2023), sin el "the" inicial. En la muestra cambia el objeto en 17 imágenes cuyo nombre de clase no dice
+  qué se cuenta; por ejemplo, `cupcake tray` cuenta cupcakes en unas imágenes y huecos vacíos en otras. El
+  CSV guarda el nombre original en `categoria_original`.
+
+### 2.3 FSC-133
+
+Muestra independiente de CAPTURe. Está en `pruebas/fsc133/muestra_fsc133.csv`:
+
+- anotaciones de FSC-133 (la versión de FSC-147 sin imágenes repetidas ni conteos en conflicto) y semilla 42;
+- 4 estratos de 50 imágenes: `7-15`, `16-30`, `31-60` y `61-150`, con 50 clases distintas en cada estrato;
+- se excluyen las 100 imágenes de la muestra de CAPTURe real y la clase `mini blinds`, que cuenta las
+  láminas de la persiana y no las persianas;
+- el objeto del prompt es la descripción de FSC-147-D de cada imagen, sin el "the" inicial. La regla por clase
+  está en `pruebas/fsc133/mapeo_clases.csv`;
+- el CSV guarda el `split` de FSC-133 (train/val/test) y 3 imágenes extra con `uso = calentamiento`.
+
+Prompt: *"How many {objeto} are there in the image?"* + sufijo. El notebook lee `fsc133_muestra.zip`
+(`manifiesto.csv` + `images/`), que se arma en local en `dataset/fsc133/` y se sube a Colab.
+
+### 2.4 Sintético 2D revisado
+
+`benchmark_sintetico/2D_rev.py` es un script de línea de comandos en Python + Pillow, sin Gradio:
+
+```
+python benchmark_sintetico/2D_rev.py      # genera benchmark_2d_sintetico_rev/ y su .zip en benchmark_sintetico/
+```
+
+- **Imágenes:** 1024 × 1024, fondo gris (200, 200, 200), 4 formas (cuadrado, círculo, triángulo, rombo) y
+  8 colores, con borde oscuro de 2 px. Una pregunta por imagen. En `distractores`, si el objetivo es azul
+  (*blue*) no hay figuras celestes (*light blue*) en la escena, y al revés, porque "blue" está contenido en
+  "light blue".
+- **Sin solapamiento:** las cajas de dos figuras quedan separadas al menos por `pad = 4 px`, también respecto
+  del borde del lienzo. Si una figura no cabe en 500 intentos, el script se detiene con error; nunca achica
+  ni omite figuras.
+- **Determinismo:** cada escena base usa su propio `random.Random`, derivado de la semilla 42.
+- **Verificación:** al terminar, `verificar_dataset()` revisa con `assert` el total de imágenes, que no haya
+  solapamientos, la respuesta correcta y el emparejamiento de las condiciones.
+
+| Experimento | Imágenes | Diseño | Pregunta |
+|---|---|---|---|
+| `solo_contar` | 225 | Figuras de 50 px, forma y color al azar. Estratos `1-15` (todos los enteros, 5 imágenes c/u), `16-30` (17, 21, 24, 27, 29), `31-60` (33, 39, 46, 52, 58) y `61-150` (67, 84, 107, 127, 147), con 10 imágenes por valor. Desde 16 no hay múltiplos de 5. | *"How many shapes are there in total in the image?"* |
+| `distractores` | 180 | 60 escenas base con K = 0..9 objetivos iguales (6 por valor), en 3 condiciones sobre las mismas posiciones: `ninguno`, `distinto` (15 distractores de otra forma y otro color) y `parecido` (15 distractores que comparten la forma o el color, mitad y mitad) | *"How many {color} {shape}s are there in the image?"* |
+| `tamano` | 120 | 60 escenas base con N = 12, 24 o 36 (20 por valor), en 2 versiones con los mismos centros, formas y colores: `35px` y `70px` | *"How many shapes are there in total in the image?"* |
+
+El zip trae `manifiesto.csv` (`id`, `experimento`, `escena_base`, `condicion`, `estrato`, `image_file`,
+`pregunta`, `ground_truth`, `tamano_px`, `n_total`, `n_objetivos`, `n_distractores`), `images/` y
+`metadata/` (un JSON por imagen con la lista de objetos). La carpeta generada y el zip no van a git: el
+script los regenera idénticos en cerca de un minuto.
+
+## 3. Protocolo común de los 16 notebooks de conteo
+
+Cada notebook se llama `piloto_<benchmark>_<modelo>.ipynb`. Entre modelos solo cambian la instalación, la
+carga y `predecir()`; entre benchmarks, solo la carga de datos y el desglose de resultados.
+
+| Aspecto | Valor |
+|---|---|
+| Entorno | Google Colab Pro, GPU L4, un modelo por sesión |
+| Precisión | `bfloat16` en los 4 modelos |
+| Decodificación | determinista: `do_sample=False` (temperatura 0 en moondream2) |
+| Tope de respuesta | `MAX_NEW_TOKENS = 32` (`max_tokens: 32` en los ajustes de moondream2) |
+| Sufijo del prompt | *"Respond with only the integer number, no other words."*, igual en todos |
+| Ejecución | una pregunta a la vez, sin hilos ni tiempo máximo por pregunta |
+| Calentamiento | 3 llamadas fuera de la muestra antes del loop, que no se guardan: filas reales de CAPTURe no muestreadas, preguntas de TallyQA no muestreadas, las 3 imágenes `calentamiento` de FSC-133 y 3 imágenes dummy de 1024 × 1024 en el sintético |
+| Latencia | `torch.cuda.synchronize()` antes y después de cada llamada, medida con `time.perf_counter()` |
+| Memoria | VRAM tras la carga y VRAM pico global de la corrida (el pico no se reinicia por pregunta) |
+| Por pregunta | `tokens_imagen`, `tokens_generados`, `truncada` (se detuvo por el tope y no porque terminó), más `mosaicos` en InternVL3.5 y `n_crops` en moondream2 |
+| Parser | `extraer_entero()`, igual en todos: el primer número en dígitos; si no hay, el primer número escrito en palabras (*zero* a *twenty*, más *none*; *no* no cuenta). Una respuesta sin número queda como `parse_fail` y cuenta como error. |
+
+Cada corrida deja dos archivos:
+
+- `detalle_<benchmark>_<modelo>.csv`: una fila por pregunta, con la respuesta cruda, la predicción, el
+  acierto, el error absoluto, el tiempo y las columnas de costo;
+- `resultados_<benchmark>_<modelo>.txt`: métricas globales y por tramo o condición, VRAM, GPU, dtype,
+  calentamiento, `MAX_NEW_TOKENS`, truncadas, tokens y versión de `transformers`.
+
+## 4. Estructura del repositorio
 
 ```
 .
 ├── README.md
+├── HIPOTESIS.md                  pregunta de investigación e hipótesis pre-registradas
 ├── .env.example                  plantilla para HF_TOKEN (copiar como .env)
 ├── .gitignore
 │
 ├── benchmark_sintetico/
-│   ├── 2D.py                     generador del benchmark sintético (interfaz Gradio)
-│   └── benchmark_2d_sintetico_lotes_2400_v2.zip   lote v2 (2.400 preguntas)
+│   ├── 2D_rev.py                 generador vigente del sintético (sección 2.4)
+│   ├── 2D.py                     generador del piloto (interfaz Gradio); lo usa explicabilidad
+│   └── benchmark_2d_sintetico_lotes_2400_v2.zip   lote v2 de 2D.py; de aquí sale el conjunto de explicabilidad
 │
-├── pruebas/                      una carpeta por benchmark, con una subcarpeta por modelo
-│   ├── capture/
-│   │   ├── <modelo>/             notebook y resultados de CAPTURe
-│   │   ├── capture_v2/           re-ejecución de CAPTURe (ver 4.2)
-│   │   └── reparseo_capture/     re-extracción del número en CAPTURe
-│   ├── fsc147/<modelo>/          + muestra_capture.csv (lista de imágenes de la muestra)
+├── pruebas/                      una carpeta por benchmark y una subcarpeta por modelo
 │   ├── tallyqa/<modelo>/
-│   ├── omnispatial/<modelo>/
-│   ├── sintetico/<modelo>/       pruebas del sintético propio (lote v1)
-│   ├── prueba_modelos/           pruebas cortas de modelos candidatos
-│   └── explicabilidad/           ver sección 5
+│   ├── capture/<modelo>/
+│   ├── fsc133/<modelo>/          + muestra_fsc133.csv y mapeo_clases.csv
+│   ├── sintetico_rev/<modelo>/
+│   ├── explicabilidad/           sección 5
+│   └── sintetico/<modelo>/       piloto con 2D.py (referencia histórica)
 │
-├── graficos/                     notebook de figuras de la parte 1
-│   └── parte1/                   figuras A, B, C, C2, D' y D1' + tabla_resumen.csv
-└── analisis/                     verificación estadística de las cifras de la memoria
+├── dataset/                      scripts y notebooks de descarga (los datos quedan fuera de git)
+├── graficos/                     figuras del piloto de la parte 1
+└── analisis/                     verificación estadística del piloto
 ```
 
-Carpetas `<modelo>`: `InternVL3_5_1B`, `InternVL2_1B` (se reemplaza), `moondream2`,
-`paligemma2_3b` (o `paligemma2`) y `qwen2_vl_2b` (o `qwen2vl` en OmniSpatial).
+Carpetas `<modelo>`: `moondream2`, `qwen2_vl_2b`, `InternVL3_5_1B` y `paligemma2_3b`. Las carpetas
+`InternVL2_1B` son del piloto (sección 7).
 
-`dataset/` guarda los datos en local: en git solo van sus scripts y notebooks de descarga
-(`capture.ipynb`, `tallyqa.py`, `omnispatial.ipynb`, `fsc147.ipynb`); las imágenes quedan fuera.
-Tampoco van a git la carpeta de memoria, presentaciones y bibliografía, ni
-`pruebas/explicabilidad/conjunto_v2/` (se obtiene descomprimiendo su zip).
+En `dataset/` solo van a git los scripts y notebooks (`capture.ipynb`, `fsc147.ipynb`, `tallyqa.py`); las
+imágenes y anotaciones quedan en local. Tampoco van a git la carpeta de memoria, presentaciones y
+bibliografía, ni `pruebas/explicabilidad/conjunto_v2/`, que se obtiene descomprimiendo su zip.
 
-## 4. Evaluación (CAPTURe, TallyQA, OmniSpatial y sintético)
+## 5. Explicabilidad (moondream2, exploratoria, ya corrida)
 
-### 4.1 Notebooks
-
-Hay un notebook por benchmark y modelo: `piloto_<benchmark>_<modelo>.ipynb`. Todos corren en
-Google Colab con una GPU T4, cada modelo en su propia sesión, y siguen la misma secuencia:
-
-1. carga del modelo y del dataset;
-2. muestreo con semilla 42;
-3. por cada pregunta: armar el prompt, llamar a `predecir(imagen, pregunta)` con un tiempo
-   máximo por pregunta, extraer la respuesta y calcular las métricas;
-4. guardar `detalle_<benchmark>_<modelo>.csv` (una fila por pregunta, con la respuesta cruda)
-   y `resultados_<benchmark>_<modelo>.txt` (resumen: métricas, VRAM pico, tiempos, fecha).
-
-Lo único que cambia entre modelos es `predecir`. En los benchmarks de conteo, el número se
-extrae con `extraer_entero()`; en OmniSpatial, `parsear_respuesta()` extrae la letra A–D.
-
-Parámetros de generación tal como están en los notebooks:
-
-| Benchmark | Instrucción de formato al final del prompt | Tope de tokens | Tiempo máximo por pregunta |
-|---|---|---|---|
-| CAPTURe y FSC-147 | "Respond with only the integer number, no other words." | 32 | 180 s (60 s en InternVL3.5) |
-| TallyQA | "Respond with only the integer number, no other words." | 32 | 30–60 s según el modelo |
-| OmniSpatial | "Answer with a single letter: A, B, C, or D." | 64 | 45–60 s según el modelo |
-| Sintético | ninguna (la pregunta del `dataset.json` tal cual) | 64 | 30–60 s según el modelo |
-
-### 4.2 CAPTURe: prompt actual y corridas anteriores
-
-Los notebooks de CAPTURe piden solo el número: al prompt del paper se le agregó
-"Respond with only the integer number, no other words." (la misma instrucción de TallyQA) y el
-tope es de 32 tokens. En el subset sintético, la frase
-del paper que pedía describir el patrón antes de contar ("First, state what the pattern is, then
-give your final count.") se reemplazó por esa misma instrucción. Esta versión todavía no se corre.
-
-Los resultados que hay hoy son de corridas anteriores, con respuestas largas:
-
-- **v1:** los CSV y TXT dentro de `pruebas/capture/<modelo>/`. Se corrió con un tope de tokens
-  bajo y varias respuestas quedaron cortadas.
-- **v2:** `pruebas/capture/capture_v2/`. Misma muestra (semilla 42, mismas 200 preguntas), con
-  tope de 512 tokens, 180 s, decodificación greedy y temperatura 0 en moondream2.
-
-`pruebas/capture/reparseo_capture/reparsear_capture.py` vuelve a extraer el número desde
-`respuesta_cruda` con una regla estricta (el último conteo enunciado de forma explícita), porque
-`extraer_entero()` toma el primer número del texto y en las respuestas largas de CAPTURe captura
-marcadores de lista y conteos parciales. `validacion_40.csv` es la revisión manual de esa regla.
-
-### 4.3 InternVL3.5 y FSC-147
-
-- **InternVL3.5-1B-HF** reemplaza a InternVL2-1B (`pruebas/capture/InternVL3_5_1B/` y
-  `pruebas/tallyqa/InternVL3_5_1B/`). Usa `AutoProcessor` + `AutoModelForImageTextToText` en fp16, sin
-  `trust_remote_code`, con la revisión fijada. El procesador corta la imagen en mosaicos de 448 px
-  (hasta 12 más una miniatura); se deja así por defecto y se registra por pregunta. Además de las
-  columnas de siempre, su CSV guarda `tokens_imagen`, `mosaicos`, `tokens_generados` (tokens que
-  escribió el modelo, incluido el de fin) y `truncada` (`True` si se detuvo por el tope de tokens y
-  no porque terminó la respuesta).
-- **FSC-147** (`pruebas/fsc147/`): las originales sin caja negra de las 100 imágenes de la muestra de
-  CAPTURe real, con la misma respuesta correcta (validado en `dataset/fsc147.ipynb`). El prompt es el
-  de CAPTURe real sin las frases sobre la caja negra. El notebook lee `fsc147_muestra_capture.zip`,
-  que se arma en local en `dataset/fsc147/` y se sube a Colab.
-
-### 4.4 Prueba de modelos candidatos
-
-`pruebas/prueba_modelos/` guarda pruebas cortas (pocas preguntas por benchmark) para decidir si un
-modelo entra a la pipeline: si carga con el procesador oficial sin `trust_remote_code`, si cabe en
-la T4, si greedy es determinista, si respeta la instrucción de formato y cuántos tokens de imagen
-usa. Contiene la prueba de InternVL3-1B-hf e InternVL3.5-1B-HF (10 preguntas por benchmark, 128 tokens):
-los dos pasaron todos los criterios con la instrucción de formato actual, y se eligió InternVL3.5.
-
-## 5. Explicabilidad (moondream2, exploratoria)
-
-Carpeta `pruebas/explicabilidad/`. El conjunto sale del lote v2 del sintético: 120 preguntas,
-cada una en 4 versiones de imagen (`c0` original, `c1` sin 1 figura objetivo, `c2` sin 2,
-`control` sin 1 figura no objetivo).
+Carpeta `pruebas/explicabilidad/`. El conjunto sale del lote v2 de `2D.py`: 120 preguntas, cada una en 4
+versiones de imagen: `c0` (original), `c1` (sin 1 figura objetivo), `c2` (sin 2) y `control` (sin 1 figura
+no objetivo). Se corrió con figuras de 35 px (corrida principal) y de 70 px (prueba de escala).
 
 | Archivo | Qué hace | Dónde corre |
 |---|---|---|
-| `preparar_conjunto.py` / `preparar_conjunto_t70.py` | Arma el conjunto con figuras de 35 px (`conjunto_v2.zip`) o de 70 px (`conjunto_t70.zip`) | Local (CPU) |
-| `01_conducta_moondream2*.ipynb` | Respuestas en las 4 versiones (oclusión) y localización por puntos con `point()` | Colab (T4) |
-| `02_rollout_moondream2*.ipynb` | Attention rollout sobre el encoder visual | Colab (T4) |
-| `03_gradcam_moondream2*.ipynb` | Grad-CAM y gradiente × entrada respecto del logit del primer token de la respuesta, en una muestra de 20 preguntas | Colab (T4) |
+| `preparar_conjunto.py` / `preparar_conjunto_t70.py` | Arma el conjunto de 35 px (`conjunto_v2.zip`) o de 70 px (`conjunto_t70.zip`) | Local (CPU) |
+| `01_conducta_moondream2*.ipynb` | Respuestas en las 4 versiones (oclusión causal, 480 consultas) y localización con `point()` en `c0` | Colab |
+| `02_rollout_moondream2*.ipynb` | Attention rollout del encoder visual en 20 imágenes, con controles gris y ruido | Colab |
+| `03_gradcam_moondream2*.ipynb` | Grad-CAM y gradiente × entrada respecto del logit del primer token de la respuesta, en 20 preguntas | Colab |
 | `analizar_conducta.py`, `analizar_rollout.py`, `analizar_gradcam.py` | Resúmenes por pregunta e imagen (`python <script>.py` para 35 px; `python <script>.py _t70` para 70 px) | Local (CPU) |
 | `generar_figuras.py` | Figuras de `resultados/figuras/` | Local (CPU) |
 | `explicabilidad_utils.py` | Funciones comunes; reconstruye las máscaras de las figuras con `benchmark_sintetico/2D.py` | — |
 
-Los notebooks leen el zip desde Google Drive (`MyDrive/memoria_explicabilidad/`). Los resultados
-quedan en `resultados/35px/` (corrida principal) y `resultados/70px/` (prueba de escala); cada
-carpeta tiene su `info_corrida.json` con la revisión del modelo, las versiones y la GPU.
+Los notebooks leen el zip desde Google Drive (`MyDrive/memoria_explicabilidad/`). Los resultados quedan en
+`resultados/35px/` y `resultados/70px/`. Cada corrida tiene su `info_corrida.json` con la revisión del
+modelo, las versiones y la GPU.
 
-## 6. Análisis y gráficos
+Esta fase se corrió antes de unificar el protocolo. Usó GPU T4, `transformers` 4.46.3, el sufijo
+*"Respond with only the integer number."* y un tope de 16 tokens. Esa corrida exploratoria no se repite; eventuales análisis adicionales sobre
+Grad-CAM (como el sanity check de aleatorización) se agregarán aparte.
 
-- `graficos/figuras_parte1.ipynb`: las figuras de la parte 1 (A, B, C, C2, D' y D1') y
-  `tabla_resumen.csv` en `graficos/parte1/`. Vuelve a extraer el número de `respuesta_cruda` con
-  un solo parser, cuenta las respuestas sin número como error y usa intervalos de Wilson.
-  Corre en local, sin GPU, y requiere `statsmodels`.
-- `analisis/estadistica_cap4.py`: recalcula desde los CSV las cifras estadísticas de la memoria
-  (borrador v5) y las compara con lo escrito. Uso desde la raíz:
-  ```
-  python analisis/estadistica_cap4.py
-  python analisis/estadistica_cap4.py --capture pruebas/capture/capture_v2
-  python analisis/estadistica_cap4.py --explic _t70
-  ```
+## 6. Análisis y gráficos (piloto)
 
-## 7. Reproducibilidad
+`graficos/figuras_parte1.ipynb` (figuras A, B, C, C2, D' y D1' con `tabla_resumen.csv` en `graficos/parte1/`)
+y `analisis/estadistica_cap4.py` (verificación de las cifras del borrador v5 de la memoria) corresponden al
+piloto. Se reemplazarán por scripts nuevos cuando estén las corridas definitivas en L4; mientras tanto no reflejan el protocolo
+de la sección 3.
 
-- Semilla 42 en todos los muestreos.
-- El token de Hugging Face va en `.env` (ver `.env.example`); `.env` no se sube.
-- Versiones de `transformers` fijadas en cada notebook:
+## 7. Referencia histórica del piloto
 
-| Modelo | CAPTURe y TallyQA | OmniSpatial | Sintético | Explicabilidad |
-|---|---|---|---|---|
-| moondream2 | 4.57.6 | 4.57.6 | 4.46.3 | 4.46.3 |
-| InternVL2-1B | 4.46.2 | 4.37.2 | 4.46.3 | — |
-| Qwen2-VL-2B | 4.46.2 | ≥ 4.46.2 | 4.46.2 | — |
-| PaliGemma2-3B | 4.46.2 | ≥ 4.45.0 | 4.46.2 | — |
-| InternVL3.5-1B-HF | ≥ 4.52.1 (probado con 5.24.1; también FSC-147) | — | — | — |
+- **InternVL2-1B** fue el cuarto modelo del piloto y lo reemplazó InternVL3.5-1B-HF. Sus notebooks y resultados
+  quedan en `pruebas/{capture,tallyqa,sintetico}/InternVL2_1B/`.
+- **`2D.py` y `pruebas/sintetico/`** son el sintético del piloto: lote v1 de 400 preguntas, sin instrucción de
+  formato. Se conservan para comparar con el sintético revisado. `2D.py` y su lote v2 siguen siendo la base
+  del conjunto de explicabilidad.
+- **Resultados del piloto:** los CSV y TXT que hoy están en `pruebas/capture/<modelo>/` y
+  `pruebas/tallyqa/<modelo>/` se obtuvieron con el protocolo anterior (GPU T4, topes y precisión distintos
+  entre modelos, tiempo máximo por pregunta y, en CAPTURe, el prompt largo del paper). Se reemplazarán con las
+  corridas en L4.
+- **OmniSpatial** (razonamiento espacial) salió del alcance de la memoria. Solo queda su notebook de descarga
+  en `dataset/omnispatial.ipynb`.
 
-## 8. Problemas conocidos del estado actual
+## 8. Reproducibilidad
 
-- Las cifras de CAPTURe (v1 y v2) son de prompts anteriores; hay que volver a correr CAPTURe con
-  el prompt actual. Mientras tanto, el notebook de figuras lee la v2.
-- El sintético todavía no tiene instrucción de formato (ver la tabla de 4.1).
-- Los resultados del sintético son del lote v1 (400 preguntas), cuyo zip ya no está en el
-  repositorio. El lote v2 está en el repositorio, pero todavía no se evalúa con los 4 modelos.
-- Los notebooks de explicabilidad mencionan `DISENO.md`, que ya no existe.
-- Los timeouts, topes de tokens y versiones de `transformers` no son iguales entre notebooks
-  (ver 4.1 y 7).
+- Semilla 42 en todos los muestreos y en el generador sintético.
+- Revisiones de los checkpoints fijadas en cada notebook (sección 1).
+- El token de Hugging Face va en `.env` (ver `.env.example`); `.env` no se sube. Los notebooks traen el marcador
+  `TU_TOKEN_DE_HUGGING_FACE`.
+- Cada `.txt` de resultados registra la GPU, el dtype y la versión de `transformers` con que se corrió.
+
+## 9. Problemas conocidos
+
+- InternVL3.5-1B-HF no fija la versión de `transformers`: usa la de Colab si es ≥ 4.52.1. La versión real
+  queda en el `.txt`.
+- La selección de la muestra de FSC-133 y el armado de `fsc133_muestra.zip` todavía no tienen un script en
+  `dataset/`. La muestra queda fijada en `pruebas/fsc133/muestra_fsc133.csv`.
+- Algunas celdas de texto de los notebooks conservan frases del piloto, como "alcanza con una T4 gratuita" o
+  "las 50 preguntas". No cambian la ejecución.
+- Los scripts de explicabilidad citan un documento de diseño que ya no está en el repositorio.
+- `graficos/figuras_parte1.ipynb` lee `pruebas/capture/capture_v2/`, que ya no existe; no corre hasta
+  actualizarlo (sección 6).
