@@ -29,6 +29,8 @@ FORMAS = ["cuadrado", "circulo", "triangulo", "rombo"]
 FORMA_EN = {"cuadrado": "square", "circulo": "circle", "triangulo": "triangle", "rombo": "diamond"}
 COLOR_EN = {"rojo": "red", "azul": "blue", "verde": "green", "amarillo": "yellow",
             "morado": "purple", "naranjo": "orange", "rosado": "pink", "celeste": "light blue"}
+# "blue" está contenido en "light blue": en el Exp. 2, si el objetivo es azul no hay distractores celestes, y al revés
+CHOQUE_COLOR = {"azul": "celeste", "celeste": "azul"}
 
 PREGUNTA_TOTAL = "How many shapes are there in total in the image?" + PROMPT_SUFFIX
 ESTRATOS_E1 = {"1-15": list(range(1, 16)), "16-30": [17, 21, 24, 27, 29],
@@ -111,7 +113,7 @@ def exp1_solo_contar():
 def distractores(rng, condicion, forma_obj, color_obj, n_mismo_color):
     """15 pares (forma, color) de distractor; ninguno coincide con el objetivo en ambas cosas."""
     otras_formas = [f for f in FORMAS if f != forma_obj]
-    otros_colores = [c for c in COLORES if c != color_obj]
+    otros_colores = [c for c in COLORES if c != color_obj and c != CHOQUE_COLOR.get(color_obj)]
     if condicion == "distinto":
         return [(rng.choice(otras_formas), rng.choice(otros_colores)) for _ in range(15)]
     pares = ([(rng.choice(otras_formas), color_obj) for _ in range(n_mismo_color)]
@@ -197,6 +199,11 @@ def verificar_dataset(salida):
     def objetivos(id_):
         return [(o["x"], o["y"], o["forma"], o["color"]) for o in metas[id_]["objetos"] if o["rol"] == "objetivo"]
 
+    for f in (x for x in filas if x["experimento"] == "distractores"):  # 2b. Exp. 2: sin el color que choca con el objetivo
+        p = metas[f["id"]]["parametros"]
+        choque = CHOQUE_COLOR.get(p["color_obj"])
+        assert all(o["color"] != choque for o in metas[f["id"]]["objetos"]), f["id"]
+
     for e in range(60):  # 3. Exp. 2: mismos objetivos en las 3 condiciones
         assert objetivos(f"e2_{e:03d}_ninguno") == objetivos(f"e2_{e:03d}_distinto") == objetivos(f"e2_{e:03d}_parecido")
     for e in range(60):  # 4. Exp. 3: mismos centros, formas y colores en 35 y 70 px
@@ -206,6 +213,7 @@ def verificar_dataset(salida):
     print(f"OK: {len(filas)} imágenes {por_exp}")
     print(f"OK: 0 solapamientos (pad = {PAD} px), todas a {PAD} px o más del borde y con la respuesta correcta")
     print("OK: distractores distintos sin forma ni color del objetivo; parecidos con exactamente uno de los dos")
+    print("OK: Exp. 2, si el objetivo es azul (blue) no hay celeste (light blue) en la escena, y al revés")
     print("OK: Exp. 2, objetivos idénticos en ninguno / distinto / parecido (60 escenas)")
     print("OK: Exp. 3, centros, formas y colores idénticos en 35 px y 70 px (60 escenas)")
 
