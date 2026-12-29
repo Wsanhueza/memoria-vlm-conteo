@@ -1,0 +1,13 @@
+modelo,condicion,n,pct_responde_0
+InternVL3.5-1B,ninguno,6,1.0
+InternVL3.5-1B,distinto,6,1.0
+InternVL3.5-1B,parecido,6,0.0
+moondream2,ninguno,6,1.0
+moondream2,distinto,6,0.5
+moondream2,parecido,6,0.16666666666666666
+PaliGemma2-3B,ninguno,6,1.0
+PaliGemma2-3B,distinto,6,1.0
+PaliGemma2-3B,parecido,6,0.16666666666666666
+Qwen2-VL-2B,ninguno,6,0.0
+Qwen2-VL-2B,distinto,6,1.0
+Qwen2-VL-2B,parecido,6,0.3333333333333333

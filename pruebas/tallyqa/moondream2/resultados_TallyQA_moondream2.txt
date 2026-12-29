@@ -1,0 +1,335 @@
+BENCHMARK: TallyQA
+MODELO: vikhyatk/moondream2 (revision=9a7d4024050840e001defacec2b00727e89149e6)
+FECHA: 2026-12-28T20:51:21.390490
+TAMANO_MUESTRA: 300
+SEMILLA: 42
+--------------------------------------------------
+TIMEOUT_RATE: 0.0000
+PARSE_FAIL_RATE: 0.0000
+ACCURACY_EXACTA: 0.8233
+MAE: 0.2367
+VARIANZA_ERROR: 0.3819
+TIEMPO_MEDIO_SEG: 0.1703
+TIEMPO_STD_SEG: 0.0459
+VRAM_PICO_MB: 4280.61
+RAM_PICO_MB: 2358.28
+VRAM_TRAS_CARGA_MB: 3680.21
+GPU: NVIDIA L4
+DTYPE: torch.bfloat16
+CALENTAMIENTO: 3 preguntas fuera de la muestra (no se guardan)
+MAX_NEW_TOKENS: 32
+TRUNCADAS: 0
+TOKENS_IMAGEN_MEDIANA: 729
+TOKENS_GENERADOS_MAX: 1
+TRANSFORMERS: 4.57.6
+--------------------------------------------------
+DESGLOSE_POR_TIPO
+  compleja: n=121 accuracy=0.7438 mae=0.3223
+  simple: n=179 accuracy=0.8771 mae=0.1788
+--------------------------------------------------
+DESGLOSE_POR_RANGO_CONTEO
+  0-2: n=260 accuracy=0.8808 mae=0.1231
+  3-5: n=31 accuracy=0.4516 mae=0.7097
+  6-15: n=9 accuracy=0.4444 mae=1.8889
+--------------------------------------------------
+DETALLE_POR_PREGUNTA (question_id | ground_truth | prediccion | parse_fail | timeout | error_abs | tiempo_seg)
+  923943482936 | 2 | 2 | False | False | 0 | 0.151
+  9238763114668 | 0 | 0 | False | False | 0 | 0.154
+  30159931 | 3 | 3 | False | False | 0 | 0.155
+  9236719017427 | 0 | 0 | False | False | 0 | 0.153
+  30106327 | 2 | 2 | False | False | 0 | 0.153
+  30123625 | 1 | 1 | False | False | 0 | 0.152
+  9234397410464 | 0 | 1 | False | False | 1 | 0.158
+  900010173358 | 2 | 3 | False | False | 1 | 0.301
+  30111702 | 1 | 1 | False | False | 0 | 0.153
+  30157773 | 5 | 4 | False | False | 1 | 0.153
+  9238728215761 | 0 | 0 | False | False | 0 | 0.154
+  30104417 | 1 | 1 | False | False | 0 | 0.154
+  9236669611143 | 1 | 1 | False | False | 0 | 0.153
+  924028954624 | 1 | 2 | False | False | 1 | 0.289
+  9233619212798 | 0 | 0 | False | False | 0 | 0.153
+  923727317353 | 7 | 2 | False | False | 5 | 0.153
+  923460975844 | 0 | 0 | False | False | 0 | 0.153
+  30109314 | 1 | 1 | False | False | 0 | 0.149
+  923837422238 | 2 | 1 | False | False | 1 | 0.154
+  30158790 | 1 | 1 | False | False | 0 | 0.152
+  30165238 | 2 | 2 | False | False | 0 | 0.152
+  915921212181 | 1 | 2 | False | False | 1 | 0.296
+  30164762 | 1 | 1 | False | False | 0 | 0.151
+  9236840117311 | 1 | 1 | False | False | 0 | 0.154
+  30106510 | 4 | 6 | False | False | 2 | 0.152
+  9235966714822 | 1 | 2 | False | False | 1 | 0.156
+  30117946 | 1 | 1 | False | False | 0 | 0.155
+  923211541679 | 1 | 1 | False | False | 0 | 0.150
+  92315413220 | 6 | 3 | False | False | 3 | 0.153
+  923489743981 | 0 | 0 | False | False | 0 | 0.152
+  30149016 | 9 | 6 | False | False | 3 | 0.300
+  923260973410 | 1 | 1 | False | False | 0 | 0.162
+  30146681 | 2 | 2 | False | False | 0 | 0.153
+  9235535816086 | 2 | 2 | False | False | 0 | 0.288
+  9233960410966 | 2 | 0 | False | False | 2 | 0.154
+  9234285318213 | 0 | 0 | False | False | 0 | 0.161
+  30118581 | 1 | 1 | False | False | 0 | 0.290
+  30098901 | 1 | 0 | False | False | 1 | 0.153
+  9241568914813 | 2 | 2 | False | False | 0 | 0.300
+  923633337071 | 1 | 0 | False | False | 1 | 0.154
+  30094511 | 1 | 1 | False | False | 0 | 0.300
+  9241198021024 | 1 | 1 | False | False | 0 | 0.158
+  30116628 | 2 | 2 | False | False | 0 | 0.147
+  9240560418041 | 1 | 1 | False | False | 0 | 0.161
+  30152143 | 1 | 1 | False | False | 0 | 0.155
+  923757851891 | 5 | 6 | False | False | 1 | 0.154
+  30149955 | 1 | 1 | False | False | 0 | 0.152
+  30153715 | 1 | 1 | False | False | 0 | 0.152
+  923558853757 | 0 | 0 | False | False | 0 | 0.153
+  30138023 | 1 | 1 | False | False | 0 | 0.154
+  9235302621211 | 1 | 1 | False | False | 0 | 0.151
+  30160012 | 1 | 1 | False | False | 0 | 0.155
+  92341293996 | 1 | 1 | False | False | 0 | 0.288
+  30156356 | 1 | 1 | False | False | 0 | 0.154
+  30104749 | 1 | 1 | False | False | 0 | 0.153
+  30152711 | 1 | 1 | False | False | 0 | 0.301
+  9234375613207 | 1 | 1 | False | False | 0 | 0.155
+  30132208 | 1 | 1 | False | False | 0 | 0.153
+  923797091999 | 0 | 0 | False | False | 0 | 0.153
+  30128276 | 1 | 1 | False | False | 0 | 0.156
+  30130209 | 5 | 6 | False | False | 1 | 0.153
+  9239647714125 | 4 | 2 | False | False | 2 | 0.152
+  30117442 | 2 | 1 | False | False | 1 | 0.152
+  30122171 | 1 | 1 | False | False | 0 | 0.151
+  30141916 | 1 | 1 | False | False | 0 | 0.155
+  9237108312412 | 2 | 1 | False | False | 1 | 0.154
+  30160698 | 0 | 0 | False | False | 0 | 0.152
+  923792434105 | 3 | 2 | False | False | 1 | 0.148
+  900012213020 | 1 | 2 | False | False | 1 | 0.295
+  30156884 | 1 | 1 | False | False | 0 | 0.153
+  30125108 | 2 | 2 | False | False | 0 | 0.153
+  30122086 | 2 | 2 | False | False | 0 | 0.289
+  30158471 | 1 | 1 | False | False | 0 | 0.154
+  30132768 | 2 | 2 | False | False | 0 | 0.152
+  923277158154 | 2 | 1 | False | False | 1 | 0.152
+  924017357404 | 0 | 0 | False | False | 0 | 0.154
+  30096828 | 0 | 0 | False | False | 0 | 0.152
+  30158680 | 1 | 1 | False | False | 0 | 0.153
+  9232270810403 | 0 | 0 | False | False | 0 | 0.154
+  30105320 | 1 | 1 | False | False | 0 | 0.152
+  30111773 | 1 | 1 | False | False | 0 | 0.153
+  30124768 | 1 | 1 | False | False | 0 | 0.157
+  30101967 | 3 | 3 | False | False | 0 | 0.156
+  30117578 | 1 | 1 | False | False | 0 | 0.154
+  30149394 | 1 | 1 | False | False | 0 | 0.153
+  30164249 | 4 | 4 | False | False | 0 | 0.302
+  30129812 | 1 | 1 | False | False | 0 | 0.155
+  30122323 | 1 | 1 | False | False | 0 | 0.153
+  30107800 | 2 | 2 | False | False | 0 | 0.156
+  30166961 | 2 | 2 | False | False | 0 | 0.154
+  9237336420809 | 1 | 1 | False | False | 0 | 0.153
+  30152159 | 1 | 1 | False | False | 0 | 0.153
+  30100115 | 2 | 1 | False | False | 1 | 0.153
+  30144800 | 1 | 1 | False | False | 0 | 0.153
+  30146856 | 1 | 1 | False | False | 0 | 0.159
+  30131669 | 1 | 1 | False | False | 0 | 0.155
+  30131912 | 2 | 2 | False | False | 0 | 0.154
+  9159280021047 | 1 | 1 | False | False | 0 | 0.384
+  9241311518635 | 1 | 2 | False | False | 1 | 0.154
+  923760199948 | 3 | 3 | False | False | 0 | 0.153
+  30120300 | 3 | 1 | False | False | 2 | 0.155
+  30098474 | 1 | 1 | False | False | 0 | 0.154
+  30113342 | 2 | 2 | False | False | 0 | 0.153
+  923672285848 | 1 | 2 | False | False | 1 | 0.152
+  30109658 | 5 | 5 | False | False | 0 | 0.156
+  923435858842 | 0 | 0 | False | False | 0 | 0.156
+  9235848917912 | 0 | 0 | False | False | 0 | 0.154
+  923227654224 | 1 | 1 | False | False | 0 | 0.156
+  30138795 | 1 | 1 | False | False | 0 | 0.163
+  30109326 | 1 | 1 | False | False | 0 | 0.156
+  30117524 | 2 | 2 | False | False | 0 | 0.155
+  30139374 | 1 | 1 | False | False | 0 | 0.304
+  30154329 | 4 | 4 | False | False | 0 | 0.152
+  30149905 | 1 | 1 | False | False | 0 | 0.154
+  30097120 | 1 | 1 | False | False | 0 | 0.154
+  30133871 | 1 | 1 | False | False | 0 | 0.156
+  30164912 | 2 | 2 | False | False | 0 | 0.155
+  923314151695 | 1 | 1 | False | False | 0 | 0.155
+  30123362 | 2 | 2 | False | False | 0 | 0.155
+  9233803011265 | 1 | 1 | False | False | 0 | 0.153
+  923213252473 | 2 | 2 | False | False | 0 | 0.156
+  30115473 | 0 | 0 | False | False | 0 | 0.156
+  924048342244 | 1 | 2 | False | False | 1 | 0.289
+  30135941 | 2 | 2 | False | False | 0 | 0.155
+  30135769 | 1 | 1 | False | False | 0 | 0.155
+  924087776903 | 0 | 0 | False | False | 0 | 0.155
+  30134325 | 2 | 2 | False | False | 0 | 0.306
+  9231756615208 | 2 | 2 | False | False | 0 | 0.155
+  30092495 | 4 | 3 | False | False | 1 | 0.305
+  30101353 | 1 | 1 | False | False | 0 | 0.153
+  30133813 | 2 | 2 | False | False | 0 | 0.153
+  9239660319549 | 0 | 0 | False | False | 0 | 0.152
+  9237994017453 | 2 | 1 | False | False | 1 | 0.154
+  9238454614354 | 1 | 1 | False | False | 0 | 0.153
+  30122822 | 1 | 1 | False | False | 0 | 0.153
+  30155658 | 1 | 1 | False | False | 0 | 0.155
+  923845967647 | 1 | 1 | False | False | 0 | 0.154
+  30163511 | 5 | 5 | False | False | 0 | 0.155
+  9234818310470 | 0 | 0 | False | False | 0 | 0.154
+  30111425 | 1 | 1 | False | False | 0 | 0.154
+  30145829 | 12 | 12 | False | False | 0 | 0.154
+  30110967 | 1 | 1 | False | False | 0 | 0.154
+  9233631314503 | 1 | 1 | False | False | 0 | 0.152
+  9232727715229 | 0 | 0 | False | False | 0 | 0.153
+  30150555 | 1 | 1 | False | False | 0 | 0.153
+  9237438919263 | 1 | 1 | False | False | 0 | 0.306
+  9239221510509 | 3 | 2 | False | False | 1 | 0.154
+  30156211 | 1 | 1 | False | False | 0 | 0.154
+  30140790 | 1 | 1 | False | False | 0 | 0.154
+  923264139510 | 3 | 2 | False | False | 1 | 0.155
+  30142779 | 5 | 2 | False | False | 3 | 0.155
+  9237777513220 | 1 | 1 | False | False | 0 | 0.154
+  30155917 | 1 | 1 | False | False | 0 | 0.156
+  30141864 | 1 | 2 | False | False | 1 | 0.310
+  30104323 | 1 | 1 | False | False | 0 | 0.153
+  923293601812 | 0 | 0 | False | False | 0 | 0.153
+  9232848416733 | 0 | 0 | False | False | 0 | 0.153
+  923238934682 | 1 | 1 | False | False | 0 | 0.154
+  30159859 | 1 | 1 | False | False | 0 | 0.155
+  30155053 | 1 | 1 | False | False | 0 | 0.155
+  30123630 | 3 | 3 | False | False | 0 | 0.154
+  30116819 | 2 | 2 | False | False | 0 | 0.154
+  30160898 | 1 | 1 | False | False | 0 | 0.157
+  30097088 | 1 | 1 | False | False | 0 | 0.154
+  30118458 | 1 | 1 | False | False | 0 | 0.307
+  30131938 | 1 | 1 | False | False | 0 | 0.155
+  923686063898 | 1 | 1 | False | False | 0 | 0.315
+  92415545606 | 0 | 0 | False | False | 0 | 0.155
+  30145971 | 2 | 2 | False | False | 0 | 0.155
+  9239254120924 | 2 | 2 | False | False | 0 | 0.155
+  30120291 | 2 | 1 | False | False | 1 | 0.155
+  30102854 | 2 | 2 | False | False | 0 | 0.155
+  30129807 | 1 | 1 | False | False | 0 | 0.152
+  924142054872 | 1 | 1 | False | False | 0 | 0.155
+  30133880 | 2 | 3 | False | False | 1 | 0.156
+  30129465 | 1 | 1 | False | False | 0 | 0.154
+  9235280712294 | 0 | 0 | False | False | 0 | 0.154
+  30117638 | 2 | 2 | False | False | 0 | 0.155
+  923738907305 | 0 | 0 | False | False | 0 | 0.155
+  923695617423 | 1 | 1 | False | False | 0 | 0.155
+  30138108 | 2 | 2 | False | False | 0 | 0.156
+  30137799 | 1 | 1 | False | False | 0 | 0.155
+  30156857 | 3 | 3 | False | False | 0 | 0.155
+  9237375019532 | 0 | 0 | False | False | 0 | 0.153
+  30134027 | 1 | 1 | False | False | 0 | 0.153
+  30115483 | 1 | 1 | False | False | 0 | 0.156
+  9240912816582 | 0 | 0 | False | False | 0 | 0.154
+  9235652612661 | 5 | 5 | False | False | 0 | 0.164
+  30125617 | 1 | 1 | False | False | 0 | 0.155
+  30125138 | 4 | 4 | False | False | 0 | 0.156
+  30116469 | 1 | 1 | False | False | 0 | 0.311
+  923464323486 | 0 | 0 | False | False | 0 | 0.155
+  30100995 | 3 | 3 | False | False | 0 | 0.156
+  30160205 | 1 | 1 | False | False | 0 | 0.154
+  30105436 | 2 | 2 | False | False | 0 | 0.153
+  30159533 | 1 | 1 | False | False | 0 | 0.167
+  30151705 | 2 | 2 | False | False | 0 | 0.157
+  30098795 | 2 | 2 | False | False | 0 | 0.156
+  923600037028 | 0 | 0 | False | False | 0 | 0.154
+  30142213 | 2 | 2 | False | False | 0 | 0.155
+  911600284713 | 1 | 2 | False | False | 1 | 0.306
+  9241139416120 | 1 | 2 | False | False | 1 | 0.163
+  30145288 | 2 | 1 | False | False | 1 | 0.155
+  30151291 | 2 | 2 | False | False | 0 | 0.155
+  30138051 | 5 | 6 | False | False | 1 | 0.155
+  9236227015332 | 0 | 0 | False | False | 0 | 0.157
+  923862106562 | 1 | 1 | False | False | 0 | 0.154
+  9237217016839 | 0 | 0 | False | False | 0 | 0.293
+  30141285 | 2 | 2 | False | False | 0 | 0.155
+  923433566491 | 1 | 2 | False | False | 1 | 0.155
+  30096123 | 1 | 1 | False | False | 0 | 0.153
+  30146435 | 1 | 1 | False | False | 0 | 0.154
+  9237711121053 | 2 | 2 | False | False | 0 | 0.156
+  924100689643 | 1 | 1 | False | False | 0 | 0.150
+  30120489 | 1 | 1 | False | False | 0 | 0.296
+  30131304 | 2 | 2 | False | False | 0 | 0.154
+  30105849 | 1 | 1 | False | False | 0 | 0.154
+  92415787401 | 0 | 0 | False | False | 0 | 0.156
+  30166670 | 2 | 2 | False | False | 0 | 0.154
+  30127380 | 3 | 2 | False | False | 1 | 0.155
+  30118986 | 1 | 1 | False | False | 0 | 0.157
+  30101780 | 1 | 1 | False | False | 0 | 0.156
+  9239148818642 | 0 | 0 | False | False | 0 | 0.155
+  9235158915802 | 0 | 1 | False | False | 1 | 0.155
+  30133213 | 2 | 2 | False | False | 0 | 0.154
+  30133721 | 1 | 1 | False | False | 0 | 0.156
+  30102942 | 1 | 1 | False | False | 0 | 0.155
+  923665518576 | 0 | 0 | False | False | 0 | 0.157
+  30110679 | 1 | 1 | False | False | 0 | 0.158
+  30148887 | 3 | 3 | False | False | 0 | 0.155
+  30106775 | 1 | 1 | False | False | 0 | 0.156
+  30159822 | 1 | 1 | False | False | 0 | 0.156
+  30127304 | 1 | 1 | False | False | 0 | 0.156
+  9241319010240 | 0 | 0 | False | False | 0 | 0.155
+  30111248 | 1 | 1 | False | False | 0 | 0.154
+  30103675 | 1 | 1 | False | False | 0 | 0.155
+  9238407712521 | 1 | 1 | False | False | 0 | 0.155
+  30164751 | 1 | 1 | False | False | 0 | 0.156
+  30162413 | 6 | 4 | False | False | 2 | 0.160
+  30120966 | 1 | 1 | False | False | 0 | 0.156
+  9237398513684 | 0 | 0 | False | False | 0 | 0.157
+  923662786764 | 2 | 2 | False | False | 0 | 0.155
+  9237974813457 | 1 | 1 | False | False | 0 | 0.156
+  30122607 | 1 | 1 | False | False | 0 | 0.155
+  30114751 | 2 | 2 | False | False | 0 | 0.155
+  923641776172 | 2 | 2 | False | False | 0 | 0.158
+  30111606 | 6 | 6 | False | False | 0 | 0.156
+  923408527472 | 1 | 1 | False | False | 0 | 0.155
+  30122506 | 1 | 1 | False | False | 0 | 0.321
+  30118974 | 2 | 2 | False | False | 0 | 0.156
+  92373302520 | 0 | 0 | False | False | 0 | 0.161
+  924093736642 | 0 | 0 | False | False | 0 | 0.156
+  30096326 | 2 | 2 | False | False | 0 | 0.302
+  30104074 | 2 | 2 | False | False | 0 | 0.156
+  9232549120371 | 0 | 0 | False | False | 0 | 0.155
+  9235869816932 | 1 | 2 | False | False | 1 | 0.157
+  30165092 | 2 | 2 | False | False | 0 | 0.156
+  92331621201 | 1 | 2 | False | False | 1 | 0.155
+  923922402993 | 1 | 2 | False | False | 1 | 0.156
+  923611793068 | 4 | 4 | False | False | 0 | 0.154
+  9235522620234 | 1 | 1 | False | False | 0 | 0.156
+  30092668 | 4 | 5 | False | False | 1 | 0.308
+  30093880 | 2 | 2 | False | False | 0 | 0.155
+  30154938 | 1 | 1 | False | False | 0 | 0.154
+  30135422 | 1 | 1 | False | False | 0 | 0.158
+  30149718 | 2 | 2 | False | False | 0 | 0.156
+  30128286 | 2 | 2 | False | False | 0 | 0.157
+  30122521 | 1 | 1 | False | False | 0 | 0.154
+  9237008317853 | 1 | 1 | False | False | 0 | 0.158
+  923554065884 | 0 | 0 | False | False | 0 | 0.155
+  30151402 | 1 | 2 | False | False | 1 | 0.155
+  923208817622 | 0 | 0 | False | False | 0 | 0.156
+  30111455 | 5 | 4 | False | False | 1 | 0.149
+  923514847025 | 0 | 0 | False | False | 0 | 0.158
+  30106481 | 2 | 2 | False | False | 0 | 0.155
+  923432392681 | 0 | 0 | False | False | 0 | 0.157
+  30159455 | 1 | 1 | False | False | 0 | 0.154
+  30123644 | 1 | 1 | False | False | 0 | 0.158
+  9237870114893 | 0 | 0 | False | False | 0 | 0.155
+  30161676 | 10 | 6 | False | False | 4 | 0.158
+  900010221845 | 4 | 3 | False | False | 1 | 0.163
+  923386952116 | 0 | 0 | False | False | 0 | 0.156
+  923345875070 | 3 | 2 | False | False | 1 | 0.156
+  30112607 | 1 | 1 | False | False | 0 | 0.157
+  30154432 | 1 | 1 | False | False | 0 | 0.156
+  30122293 | 6 | 6 | False | False | 0 | 0.156
+  30105471 | 1 | 1 | False | False | 0 | 0.157
+  9235980221187 | 0 | 0 | False | False | 0 | 0.158
+  30150522 | 2 | 2 | False | False | 0 | 0.155
+  30149651 | 1 | 1 | False | False | 0 | 0.154
+  9233884914632 | 1 | 1 | False | False | 0 | 0.156
+  9241677211583 | 1 | 1 | False | False | 0 | 0.156
+  30117114 | 1 | 1 | False | False | 0 | 0.157
+  30109201 | 1 | 1 | False | False | 0 | 0.318
+  90002459653 | 1 | 1 | False | False | 0 | 0.312
+  30155605 | 2 | 3 | False | False | 1 | 0.171
+  30165682 | 2 | 2 | False | False | 0 | 0.156
+  9237575316933 | 1 | 1 | False | False | 0 | 0.156
+  30141264 | 6 | 6 | False | False | 0 | 0.157
+  9237578716238 | 1 | 1 | False | False | 0 | 0.156

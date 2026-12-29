@@ -1,0 +1,17 @@
+hipotesis,conjunto,modelo,cumple
+H1 redondos,Sintético exp. 1,InternVL3.5-1B,True
+H1 redondos,Sintético exp. 1,moondream2,False
+H1 redondos,Sintético exp. 1,PaliGemma2-3B,True
+H1 redondos,Sintético exp. 1,Qwen2-VL-2B,True
+H1 redondos,FSC-133,InternVL3.5-1B,True
+H1 redondos,FSC-133,moondream2,False
+H1 redondos,FSC-133,PaliGemma2-3B,True
+H1 redondos,FSC-133,Qwen2-VL-2B,True
+H2 distractores,Sintético exp. 2,InternVL3.5-1B,True
+H2 distractores,Sintético exp. 2,moondream2,False
+H2 distractores,Sintético exp. 2,PaliGemma2-3B,False
+H2 distractores,Sintético exp. 2,Qwen2-VL-2B,False
+H3 tamaño,Sintético exp. 3,InternVL3.5-1B,True
+H3 tamaño,Sintético exp. 3,moondream2,True
+H3 tamaño,Sintético exp. 3,PaliGemma2-3B,False
+H3 tamaño,Sintético exp. 3,Qwen2-VL-2B,False

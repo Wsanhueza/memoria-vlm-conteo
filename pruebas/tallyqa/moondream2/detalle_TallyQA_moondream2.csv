@@ -1,0 +1,301 @@
+question_id,imagen,pregunta,ground_truth,issimple,data_source,respuesta_cruda,prediccion,parse_fail,timeout,error_abs,acierto_exacto,tiempo_seg,tokens_imagen,n_crops,tokens_generados,truncada
+923943482936,VG_100K_2/2394348.jpg,How many zebras are in the center of this image?,2,False,amt,2,2,False,False,0,True,0.15149710099990443,729,2,1,False
+9238763114668,VG_100K_2/2387631.jpg,How many people are playing tennis on the snow?,0,False,amt,0,0,False,False,0,True,0.15414989000009882,729,2,1,False
+30159931,VG_100K/2317046.jpg,How many paper sacks are there?,3,True,imported_genome,3,3,False,False,0,True,0.1553325939999013,729,2,1,False
+9236719017427,VG_100K/2367190.jpg,How many people are cooking food near the window?,0,False,amt,0,0,False,False,0,True,0.1527314429999933,729,2,1,False
+30106327,VG_100K_2/2404931.jpg,How many horses are in the picture?,2,True,imported_genome,2,2,False,False,0,True,0.15344080099998791,729,2,1,False
+30123625,VG_100K_2/2378056.jpg,How many umbrellas are there?,1,True,imported_genome,1,1,False,False,0,True,0.1518982899999628,729,2,1,False
+9234397410464,VG_100K/2343974.jpg,How many people are sitting on the top of the boat?,0,False,amt,1,1,False,False,1,False,0.15831398599993918,729,2,1,False
+900010173358,VG_100K_2/1017.jpg,How many pictures on the wall are displayed in landscape setting as opposed to portait?,2,False,amt,3,3,False,False,1,False,0.30077353900014714,729,9,1,False
+30111702,VG_100K_2/2396719.jpg,How many people are in the picture?,1,True,imported_genome,1,1,False,False,0,True,0.15259005799998704,729,2,1,False
+30157773,VG_100K/2320895.jpg,How many zebras are pictured?,5,True,imported_genome,4,4,False,False,1,False,0.153401034999888,729,2,1,False
+9238728215761,VG_100K_2/2387282.jpg,How many people are driving motors?,0,False,amt,0,0,False,False,0,True,0.15394858399986333,729,2,1,False
+30104417,VG_100K_2/2405957.jpg,How many motorcycles are visible?,1,True,imported_genome,1,1,False,False,0,True,0.15444790200012903,729,2,1,False
+9236669611143,VG_100K/2366696.jpg,How many birds are flying?,1,False,amt,1,1,False,False,0,True,0.15283793799994783,729,2,1,False
+924028954624,VG_100K_2/2402895.jpg,How many person wear spects in the image?,1,False,amt,2,2,False,False,1,False,0.28940373099999306,729,9,1,False
+9233619212798,VG_100K/2336192.jpg,How many people are playing football?,0,False,amt,0,0,False,False,0,True,0.15333466400011275,729,2,1,False
+923727317353,VG_100K/2372731.jpg,How many people are riding in boats?,7,False,amt,2,2,False,False,5,False,0.15319963400020242,729,2,1,False
+923460975844,VG_100K/2346097.jpg,How many people are sleeping on the ground?,0,False,amt,0,0,False,False,0,True,0.15286565299993526,729,2,1,False
+30109314,VG_100K_2/2400387.jpg,How many tusks can be seen in the picture?,1,True,imported_genome,1,1,False,False,0,True,0.14869490700016286,729,2,1,False
+923837422238,VG_100K_2/2383742.jpg,How many cows are laying down?,2,False,amt,1,1,False,False,1,False,0.15413181100007023,729,2,1,False
+30158790,VG_100K/2318940.jpg,How many streets are there?,1,True,imported_genome,1,1,False,False,0,True,0.1522794749998866,729,2,1,False
+30165238,VG_100K_2/2411850.jpg,How many vases are in the picture?,2,True,imported_genome,2,2,False,False,0,True,0.1523483840001063,729,2,1,False
+915921212181,VG_100K/1592121.jpg,How many signs are orange and red?,1,False,amt,2,2,False,False,1,False,0.2961532649999299,729,9,1,False
+30164762,VG_100K_2/2412152.jpg,How many jets are shown?,1,True,imported_genome,1,1,False,False,0,True,0.1509596999999303,729,2,1,False
+9236840117311,VG_100K/2368401.jpg,How many baby elephants are there?,1,False,amt,1,1,False,False,0,True,0.15372132499987856,729,2,1,False
+30106510,VG_100K_2/2404791.jpg,How many cars are on the train?,4,True,imported_genome,6,6,False,False,2,False,0.15232346499988125,729,2,1,False
+9235966714822,VG_100K/2359667.jpg,How many figures are ringing a bell?,1,False,amt,2,2,False,False,1,False,0.1558662390000336,729,2,1,False
+30117946,VG_100K_2/2387021.jpg,How many computers are in the photo?,1,True,imported_genome,1,1,False,False,0,True,0.15474322499994742,729,2,1,False
+923211541679,VG_100K/2321154.jpg,How many baby elephants are in the picture?,1,False,amt,1,1,False,False,0,True,0.1503472019999208,729,2,1,False
+92315413220,VG_100K/2315413.jpg,How many stripes are on the players shirt?,6,False,amt,3,3,False,False,3,False,0.15298721699991802,729,2,1,False
+923489743981,VG_100K/2348974.jpg,How many elephants are laying down?,0,False,amt,0,0,False,False,0,True,0.15219154400006119,729,2,1,False
+30149016,VG_100K/2335549.jpg,How many objects are in this picture?,9,True,imported_genome,6,6,False,False,3,False,0.29955841700007113,729,10,1,False
+923260973410,VG_100K/2326097.jpg,How many people in the image are wearing a blue shirt?,1,False,amt,1,1,False,False,0,True,0.1616080219998821,729,2,1,False
+30146681,VG_100K/2339404.jpg,How many cars are there?,2,True,imported_genome,2,2,False,False,0,True,0.1525505820000035,729,2,1,False
+9235535816086,VG_100K/2355358.jpg,How many yellow buses are there?,2,False,amt,2,2,False,False,0,True,0.2879165509998529,729,9,1,False
+9233960410966,VG_100K/2339604.jpg,How many giraffes are to the left of the center pole?,2,False,amt,0,0,False,False,2,False,0.15372861499986357,729,2,1,False
+9234285318213,VG_100K/2342853.jpg,How many people are sitting on the ground?,0,False,amt,0,0,False,False,0,True,0.1610180110001238,729,2,1,False
+30118581,VG_100K_2/2386059.jpg,How many tails do you see in the picture?,1,True,imported_genome,1,1,False,False,0,True,0.28979190300015034,729,9,1,False
+30098901,VG_100K_2/2408885.jpg,How many cars are on the street?,1,True,imported_genome,0,0,False,False,1,False,0.1527805470000203,729,2,1,False
+9241568914813,VG_100K_2/2415689.jpg,How many lemon slices are almost perfectly parallel to each other?,2,False,amt,2,2,False,False,0,True,0.3003467699998055,729,10,1,False
+923633337071,VG_100K/2363333.jpg,How many horses are running in the competition?,1,False,amt,0,0,False,False,1,False,0.15434889299990573,729,2,1,False
+30094511,VG_100K_2/2412929.jpg,How many people are in the photograph?,1,True,imported_genome,1,1,False,False,0,True,0.30029925000008006,729,10,1,False
+9241198021024,VG_100K_2/2411980.jpg,How many people are wearing a red hat?,1,False,amt,1,1,False,False,0,True,0.15778000800014524,729,2,1,False
+30116628,VG_100K_2/2389057.jpg,How many beds are there?,2,True,imported_genome,2,2,False,False,0,True,0.14664655000001403,729,2,1,False
+9240560418041,VG_100K_2/2405604.jpg,How many kids are wearing a white shirt?,1,False,amt,1,1,False,False,0,True,0.16091988099992705,729,2,1,False
+30152143,VG_100K/2330422.jpg,How many people are there?,1,True,imported_genome,1,1,False,False,0,True,0.15536855900018054,729,2,1,False
+923757851891,VG_100K/2375785.jpg,How many people are standing in the picture?,5,False,amt,6,6,False,False,1,False,0.15388840900004652,729,2,1,False
+30149955,VG_100K/2334014.jpg,How many trains are there?,1,True,imported_genome,1,1,False,False,0,True,0.1519755089998398,729,2,1,False
+30153715,VG_100K/2327666.jpg,How many people are in this photo?,1,True,imported_genome,1,1,False,False,0,True,0.15224434300012035,729,2,1,False
+923558853757,VG_100K/2355885.jpg,How many people have birds in the image?,0,False,amt,0,0,False,False,0,True,0.1526481580001473,729,2,1,False
+30138023,VG_100K/2353922.jpg,How many sleds are there?,1,True,imported_genome,1,1,False,False,0,True,0.15361865600016245,729,2,1,False
+9235302621211,VG_100K/2353026.jpg,How many of the men are wearing glasses?,1,False,amt,1,1,False,False,0,True,0.1507305869999982,729,2,1,False
+30160012,VG_100K/2316912.jpg,How many tennis rackets are in the picture?,1,True,imported_genome,1,1,False,False,0,True,0.1545745779999379,729,2,1,False
+92341293996,VG_100K/2341293.jpg,How many people holds a cup?,1,False,amt,1,1,False,False,0,True,0.28836942800012366,729,9,1,False
+30156356,VG_100K/2323351.jpg,How many televisions are in the room?,1,True,imported_genome,1,1,False,False,0,True,0.15388105500005622,729,2,1,False
+30104749,VG_100K_2/2405765.jpg,How many televisions are there?,1,True,imported_genome,1,1,False,False,0,True,0.1532104390000768,729,2,1,False
+30152711,VG_100K/2329363.jpg,How many men?,1,True,imported_genome,1,1,False,False,0,True,0.30117907899989405,729,10,1,False
+9234375613207,VG_100K/2343756.jpg,How many cars have a surfboard on the roof?,1,False,amt,1,1,False,False,0,True,0.15475374899983763,729,2,1,False
+30132208,VG_100K/2363669.jpg,How many showers are in the bathroom?,1,True,imported_genome,1,1,False,False,0,True,0.15297570200004884,729,2,1,False
+923797091999,VG_100K_2/2379709.jpg,How many people are sitting on the top of train?,0,False,amt,0,0,False,False,0,True,0.15278585100008968,729,2,1,False
+30128276,VG_100K/2370469.jpg,How many people are pictured here?,1,True,imported_genome,1,1,False,False,0,True,0.15551481900001818,729,2,1,False
+30130209,VG_100K/2367174.jpg,How many cows are there?,5,True,imported_genome,6,6,False,False,1,False,0.15332251199993152,729,2,1,False
+9239647714125,VG_100K_2/2396477.jpg,How many fingers are in a curved shape?,4,False,amt,2,2,False,False,2,False,0.15221206100000018,729,2,1,False
+30117442,VG_100K_2/2387817.jpg,How many people are pictured?,2,True,imported_genome,1,1,False,False,1,False,0.15248134800003754,729,2,1,False
+30122171,VG_100K_2/2380381.jpg,How many people are in the picture?,1,True,imported_genome,1,1,False,False,0,True,0.15132072400001562,729,2,1,False
+30141916,VG_100K/2347333.jpg,How many desktop computers are shown?,1,True,imported_genome,1,1,False,False,0,True,0.15483530699998482,729,2,1,False
+9237108312412,VG_100K/2371083.jpg,How many of the players are on the pitchers mound?,2,False,amt,1,1,False,False,1,False,0.15433698699985143,729,2,1,False
+30160698,VG_100K/2315831.jpg,How many people are shown?,0,True,imported_genome,0,0,False,False,0,True,0.1522026669999832,729,2,1,False
+923792434105,VG_100K_2/2379243.jpg,How many limbs with digits on them can you see in the photo?,3,False,amt,2,2,False,False,1,False,0.14826163400016412,729,2,1,False
+900012213020,VG_100K_2/1221.jpg,How many people are holding a trophy?,1,False,amt,2,2,False,False,1,False,0.2945842350000021,729,9,1,False
+30156884,VG_100K/2322493.jpg,How many buses are in the picture?,1,True,imported_genome,1,1,False,False,0,True,0.15263455499984957,729,2,1,False
+30125108,VG_100K/2375783.jpg,How many people are in the ocean?,2,True,imported_genome,2,2,False,False,0,True,0.15250706400001945,729,2,1,False
+30122086,VG_100K_2/2380522.jpg,How many people are there?,2,True,imported_genome,2,2,False,False,0,True,0.2892543350001233,729,9,1,False
+30158471,VG_100K/2319521.jpg,How many people are pictured?,1,True,imported_genome,1,1,False,False,0,True,0.1535900669998682,729,2,1,False
+30132768,VG_100K/2362775.jpg,How many propellers in view?,2,True,imported_genome,2,2,False,False,0,True,0.15165739400003986,729,2,1,False
+923277158154,VG_100K/2327715.jpg,How many yellow numbers on the far green wall are odd?,2,False,amt,1,1,False,False,1,False,0.15233420000004116,729,2,1,False
+924017357404,VG_100K_2/2401735.jpg,How many purple frogs are in the image?,0,False,amt,0,0,False,False,0,True,0.15371247500002028,729,2,1,False
+30096828,VG_100K_2/2409834.jpg,How many elephants are pictured?,0,True,imported_genome,0,0,False,False,0,True,0.1524840720001066,729,2,1,False
+30158680,VG_100K/2319133.jpg,How many cats are there?,1,True,imported_genome,1,1,False,False,0,True,0.15271918199982792,729,2,1,False
+9232270810403,VG_100K/2322708.jpg,How many people are reading book?,0,False,amt,0,0,False,False,0,True,0.15421889699996427,729,2,1,False
+30105320,VG_100K_2/2405491.jpg,How many surfers?,1,True,imported_genome,1,1,False,False,0,True,0.15224899300005745,729,2,1,False
+30111773,VG_100K_2/2396590.jpg,How many people are in the picture?,1,True,imported_genome,1,1,False,False,0,True,0.15329074399983256,729,2,1,False
+30124768,VG_100K/2376306.jpg,How many people are shown?,1,True,imported_genome,1,1,False,False,0,True,0.15685916799998267,729,2,1,False
+30101967,VG_100K_2/2407179.jpg,How many donuts are already made?,3,True,imported_genome,3,3,False,False,0,True,0.15605493100019885,729,2,1,False
+30117578,VG_100K_2/2387626.jpg,How many letter A's are in the room?,1,True,imported_genome,1,1,False,False,0,True,0.15358851499991033,729,2,1,False
+30149394,VG_100K/2334957.jpg,How many bikes are in the photo?,1,True,imported_genome,1,1,False,False,0,True,0.15348343799996655,729,2,1,False
+30164249,VG_100K_2/2412530.jpg,How many legs are visible?,4,True,imported_genome,4,4,False,False,0,True,0.30191793399990274,729,10,1,False
+30129812,VG_100K/2367900.jpg,How many phones can be seen?,1,True,imported_genome,1,1,False,False,0,True,0.15502323600003365,729,2,1,False
+30122323,VG_100K_2/2380144.jpg,How many toilets are there?,1,True,imported_genome,1,1,False,False,0,True,0.15274171599980946,729,2,1,False
+30107800,VG_100K_2/2402725.jpg,How many planes are in the air?,2,True,imported_genome,2,2,False,False,0,True,0.1557433850000507,729,2,1,False
+30166961,VG_100K_2/2417916.jpg,How many sandwiches are here?,2,True,imported_genome,2,2,False,False,0,True,0.15372467799988954,729,2,1,False
+9237336420809,VG_100K/2373364.jpg,How many cups are in a hand?,1,False,amt,1,1,False,False,0,True,0.15293773899998087,729,2,1,False
+30152159,VG_100K/2330395.jpg,How many cats are in the photo?,1,True,imported_genome,1,1,False,False,0,True,0.15275915400002305,729,2,1,False
+30100115,VG_100K_2/2408143.jpg,How many people are shown on the bus?,2,True,imported_genome,1,1,False,False,1,False,0.1528899630000069,729,2,1,False
+30144800,VG_100K/2342538.jpg,How many people are in this picture?,1,True,imported_genome,1,1,False,False,0,True,0.15348603400002503,729,2,1,False
+30146856,VG_100K/2339153.jpg,How many trains are there?,1,True,imported_genome,1,1,False,False,0,True,0.15916811800002506,729,2,1,False
+30131669,VG_100K/2364599.jpg,How many women are visible?,1,True,imported_genome,1,1,False,False,0,True,0.1548692399999254,729,2,1,False
+30131912,VG_100K/2364175.jpg,How many people are in the picture?,2,True,imported_genome,2,2,False,False,0,True,0.154123090999974,729,2,1,False
+9159280021047,VG_100K/1592800.jpg,How many people are wearing a white coat?,1,False,amt,1,1,False,False,0,True,0.38402956499999163,729,13,1,False
+9241311518635,VG_100K_2/2413115.jpg,How many giraffes are standing by the fence?,1,False,amt,2,2,False,False,1,False,0.15376316099991527,729,2,1,False
+923760199948,VG_100K/2376019.jpg,How many towels are hanging next to the toilet?,3,False,amt,3,3,False,False,0,True,0.1527935939998315,729,2,1,False
+30120300,VG_100K_2/2383405.jpg,How many tails are on the kite?,3,True,imported_genome,1,1,False,False,2,False,0.1551089919998958,729,2,1,False
+30098474,VG_100K_2/2408665.jpg,How many people are in the picture?,1,True,imported_genome,1,1,False,False,0,True,0.1538931869999942,729,2,1,False
+30113342,VG_100K_2/2394060.jpg,How many lemons in the bowl?,2,True,imported_genome,2,2,False,False,0,True,0.1527134150001075,729,2,1,False
+923672285848,VG_100K/2367228.jpg,How many surfers are completely dressed?,1,False,amt,2,2,False,False,1,False,0.1522652940000171,729,2,1,False
+30109658,VG_100K_2/2399932.jpg,How many giraffes are there?,5,True,imported_genome,5,5,False,False,0,True,0.15559513799985325,729,2,1,False
+923435858842,VG_100K/2343585.jpg,How many people are playing football on the field?,0,False,amt,0,0,False,False,0,True,0.15559162699992157,729,2,1,False
+9235848917912,VG_100K/2358489.jpg,How many people are playing psp game?,0,False,amt,0,0,False,False,0,True,0.15393093000011504,729,2,1,False
+923227654224,VG_100K/2322765.jpg,How many man sitiing on the elephant?,1,False,amt,1,1,False,False,0,True,0.155940727999905,729,2,1,False
+30138795,VG_100K/2352599.jpg,How many grills are there?,1,True,imported_genome,1,1,False,False,0,True,0.16282087300010062,729,2,1,False
+30109326,VG_100K_2/2400369.jpg,How many vehicles are shown?,1,True,imported_genome,1,1,False,False,0,True,0.15649556299990763,729,2,1,False
+30117524,VG_100K_2/2387696.jpg,How many bears are there?,2,True,imported_genome,2,2,False,False,0,True,0.1549574450000364,729,2,1,False
+30139374,VG_100K/2351586.jpg,How many cats are there?,1,True,imported_genome,1,1,False,False,0,True,0.3042039270001169,729,10,1,False
+30154329,VG_100K/2326639.jpg,How many planes are there?,4,True,imported_genome,4,4,False,False,0,True,0.1515043979998154,729,2,1,False
+30149905,VG_100K/2334088.jpg,How many people are there?,1,True,imported_genome,1,1,False,False,0,True,0.15431796400002895,729,2,1,False
+30097120,VG_100K_2/2409708.jpg,How many cats are in the photo?,1,True,imported_genome,1,1,False,False,0,True,0.1542033390001052,729,2,1,False
+30133871,VG_100K/2360894.jpg,How many trains are in the picture?,1,True,imported_genome,1,1,False,False,0,True,0.15638326799989954,729,2,1,False
+30164912,VG_100K_2/2412040.jpg,How many people are shown?,2,True,imported_genome,2,2,False,False,0,True,0.155201476000002,729,2,1,False
+923314151695,VG_100K/2331415.jpg,How many of the glasses are empty?,1,False,amt,1,1,False,False,0,True,0.15496522499984167,729,2,1,False
+30123362,VG_100K_2/2378517.jpg,How many beds are in the picture?,2,True,imported_genome,2,2,False,False,0,True,0.15534199199987597,729,2,1,False
+9233803011265,VG_100K/2338030.jpg,How many blue umbrellas are in the image?,1,False,amt,1,1,False,False,0,True,0.15306374099986897,729,2,1,False
+923213252473,VG_100K/2321325.jpg,How many palm trees are standing to the right of the truck?,2,False,amt,2,2,False,False,0,True,0.15561475399999836,729,2,1,False
+30115473,VG_100K_2/2390784.jpg,How many people are in this photo?,0,True,imported_genome,0,0,False,False,0,True,0.15598285200007922,729,2,1,False
+924048342244,VG_100K_2/2404834.jpg,How many street signs are in the image?,1,False,amt,2,2,False,False,1,False,0.28927362099989296,729,9,1,False
+30135941,VG_100K/2357400.jpg,How many cats are there?,2,True,imported_genome,2,2,False,False,0,True,0.15467299500005538,729,2,1,False
+30135769,VG_100K/2357697.jpg,How many cell phones are on the desk?,1,True,imported_genome,1,1,False,False,0,True,0.15531522800006314,729,2,1,False
+924087776903,VG_100K_2/2408777.jpg,How many people are playing football?,0,False,amt,0,0,False,False,0,True,0.15520924199995534,729,2,1,False
+30134325,VG_100K/2360154.jpg,How many sandwiches are there?,2,True,imported_genome,2,2,False,False,0,True,0.30623116599986133,729,10,1,False
+9231756615208,VG_100K/2317566.jpg,How many segments of that big thick line have their gold on the top?,2,False,amt,2,2,False,False,0,True,0.15453225299984297,729,2,1,False
+30092495,VG_100K/6.jpg,How many glasses are in the table?,4,True,imported_genome,3,3,False,False,1,False,0.3051818370001911,729,9,1,False
+30101353,VG_100K_2/2407480.jpg,How many hydrants are there?,1,True,imported_genome,1,1,False,False,0,True,0.15289189800000713,729,2,1,False
+30133813,VG_100K/2360987.jpg,How many sinks are there?,2,True,imported_genome,2,2,False,False,0,True,0.15309765599999992,729,2,1,False
+9239660319549,VG_100K_2/2396603.jpg,How many people are reading book?,0,False,amt,0,0,False,False,0,True,0.1519981630001439,729,2,1,False
+9237994017453,VG_100K_2/2379940.jpg,How many clock faces are visible on the structure in the middle of the platform?,2,False,amt,1,1,False,False,1,False,0.1544869120000385,729,2,1,False
+9238454614354,VG_100K_2/2384546.jpg,How many players are holding a tennis racket in their left hand?,1,False,amt,1,1,False,False,0,True,0.15268668699991395,729,2,1,False
+30122822,VG_100K_2/2379387.jpg,How many kites?,1,True,imported_genome,1,1,False,False,0,True,0.1534130739999,729,2,1,False
+30155658,VG_100K/2324502.jpg,How many horses are shown?,1,True,imported_genome,1,1,False,False,0,True,0.15512283499992918,729,2,1,False
+923845967647,VG_100K_2/2384596.jpg,How many sentient beings are dogs in this image?,1,False,amt,1,1,False,False,0,True,0.15395754900009706,729,2,1,False
+30163511,VG_100K_2/2413057.jpg,How many giraffes are pictured?,5,True,imported_genome,5,5,False,False,0,True,0.15496722800003226,729,2,1,False
+9234818310470,VG_100K/2348183.jpg,How many black cows are there?,0,False,amt,0,0,False,False,0,True,0.15404326699990634,729,2,1,False
+30111425,VG_100K_2/2397109.jpg,How many statues are in the picture?,1,True,imported_genome,1,1,False,False,0,True,0.15424377900012587,729,2,1,False
+30145829,VG_100K/2340864.jpg,How many window panes are there?,12,True,imported_genome,12,12,False,False,0,True,0.15445060700017166,729,2,1,False
+30110967,VG_100K_2/2397849.jpg,How many flag poles are in the picture?,1,True,imported_genome,1,1,False,False,0,True,0.1540619140000672,729,2,1,False
+9233631314503,VG_100K/2336313.jpg,How many people wearing blue shirts are there?,1,False,amt,1,1,False,False,0,True,0.15235220399995342,729,2,1,False
+9232727715229,VG_100K/2327277.jpg,How many white color birds are there?,0,False,amt,0,0,False,False,0,True,0.15292628499992134,729,2,1,False
+30150555,VG_100K/2333095.jpg,How many people are there?,1,True,imported_genome,1,1,False,False,0,True,0.15317450500015184,729,2,1,False
+9237438919263,VG_100K/2374389.jpg,How many people are wearing black shirt?,1,False,amt,1,1,False,False,0,True,0.3057568149999952,729,10,1,False
+9239221510509,VG_100K_2/2392215.jpg,How many people are riding the elephant?,3,False,amt,2,2,False,False,1,False,0.15363494199982597,729,2,1,False
+30156211,VG_100K/2323574.jpg,How many knives are in the photo?,1,True,imported_genome,1,1,False,False,0,True,0.15358774699984679,729,2,1,False
+30140790,VG_100K/2349272.jpg,How many people are there in this picture?,1,True,imported_genome,1,1,False,False,0,True,0.15378238600010263,729,2,1,False
+923264139510,VG_100K/2326413.jpg,How many pieces of clothing has the toddler not thrown in the toilet?,3,False,amt,2,2,False,False,1,False,0.155038685999898,729,2,1,False
+30142779,VG_100K/2345999.jpg,How many snowboards are in the picture?,5,True,imported_genome,2,2,False,False,3,False,0.15540499999997337,729,2,1,False
+9237777513220,VG_100K_2/2377775.jpg,How many people are on elephants?,1,False,amt,1,1,False,False,0,True,0.1540298370000528,729,2,1,False
+30155917,VG_100K/2324069.jpg,How many trees are in the field?,1,True,imported_genome,1,1,False,False,0,True,0.15559923799992248,729,2,1,False
+30141864,VG_100K/2347413.jpg,How many clocks are here?,1,True,imported_genome,2,2,False,False,1,False,0.3099844519999806,729,10,1,False
+30104323,VG_100K_2/2406010.jpg,How many people are there?,1,True,imported_genome,1,1,False,False,0,True,0.15327710300016406,729,2,1,False
+923293601812,VG_100K/2329360.jpg,How many airplane on the ground?,0,False,amt,0,0,False,False,0,True,0.15263699000001907,729,2,1,False
+9232848416733,VG_100K/2328484.jpg,How many people are playing football?,0,False,amt,0,0,False,False,0,True,0.1534014290000414,729,2,1,False
+923238934682,VG_100K/2323893.jpg,How many people are wearing a blue sweatshirt?,1,False,amt,1,1,False,False,0,True,0.15376063600001544,729,2,1,False
+30159859,VG_100K/2317155.jpg,How many people are in the picture?,1,True,imported_genome,1,1,False,False,0,True,0.15479608600003303,729,2,1,False
+30155053,VG_100K/2325455.jpg,How many clocks are shown?,1,True,imported_genome,1,1,False,False,0,True,0.15451666800004205,729,2,1,False
+30123630,VG_100K_2/2378046.jpg,How many signs are there?,3,True,imported_genome,3,3,False,False,0,True,0.15427789799991842,729,2,1,False
+30116819,VG_100K_2/2388783.jpg,How many horses are pictured?,2,True,imported_genome,2,2,False,False,0,True,0.1540712020000683,729,2,1,False
+30160898,VG_100K/2315504.jpg,How many busses?,1,True,imported_genome,1,1,False,False,0,True,0.1572465720000764,729,2,1,False
+30097088,VG_100K_2/2409721.jpg,How many dogs?,1,True,imported_genome,1,1,False,False,0,True,0.1542633209999167,729,2,1,False
+30118458,VG_100K_2/2386232.jpg,How many people are shown?,1,True,imported_genome,1,1,False,False,0,True,0.3065075199999683,729,10,1,False
+30131938,VG_100K/2364135.jpg,How many people in the photo?,1,True,imported_genome,1,1,False,False,0,True,0.1547257110000828,729,2,1,False
+923686063898,VG_100K/2368606.jpg,How many people in pink jackets are there?,1,False,amt,1,1,False,False,0,True,0.3146813219998421,729,10,1,False
+92415545606,VG_100K_2/2415545.jpg,How many horses are carrying surfboards?,0,False,amt,0,0,False,False,0,True,0.15537196299987954,729,2,1,False
+30145971,VG_100K/2340630.jpg,How many lamps are shown?,2,True,imported_genome,2,2,False,False,0,True,0.15548247499987156,729,2,1,False
+9239254120924,VG_100K_2/2392541.jpg,How many cable wires are below the bird's feet?,2,False,amt,2,2,False,False,0,True,0.15497457700007544,729,2,1,False
+30120291,VG_100K_2/2383419.jpg,How many tusks does the elephant have?,2,True,imported_genome,1,1,False,False,1,False,0.15520808700011912,729,2,1,False
+30102854,VG_100K_2/2406699.jpg,How many train tracks are there?,2,True,imported_genome,2,2,False,False,0,True,0.15519988100004412,729,2,1,False
+30129807,VG_100K/2367908.jpg,How many women are in the photo?,1,True,imported_genome,1,1,False,False,0,True,0.15213071699986358,729,2,1,False
+924142054872,VG_100K_2/2414205.jpg,How many peoples holding the bike?,1,False,amt,1,1,False,False,0,True,0.15451780500006862,729,2,1,False
+30133880,VG_100K/2360875.jpg,How many items are on the fireplace?,2,True,imported_genome,3,3,False,False,1,False,0.1563947619999908,729,2,1,False
+30129465,VG_100K/2368484.jpg,How many refrigerators are there?,1,True,imported_genome,1,1,False,False,0,True,0.15424512000004142,729,2,1,False
+9235280712294,VG_100K/2352807.jpg,How many cars in the parking lot are yellow?,0,False,amt,0,0,False,False,0,True,0.15420912899980976,729,2,1,False
+30117638,VG_100K_2/2387530.jpg,How many computers are on the table?,2,True,imported_genome,2,2,False,False,0,True,0.15513733700004195,729,2,1,False
+923738907305,VG_100K/2373890.jpg,How many people are eating food?,0,False,amt,0,0,False,False,0,True,0.15541866800003845,729,2,1,False
+923695617423,VG_100K/2369561.jpg,How many of the people are police officers?,1,False,amt,1,1,False,False,0,True,0.15539887199997793,729,2,1,False
+30138108,VG_100K/2353785.jpg,How many people are in this photo?,2,True,imported_genome,2,2,False,False,0,True,0.15575399099998322,729,2,1,False
+30137799,VG_100K/2354294.jpg,How many men are there?,1,True,imported_genome,1,1,False,False,0,True,0.15491055600000436,729,2,1,False
+30156857,VG_100K/2322543.jpg,How many suitcases are there?,3,True,imported_genome,3,3,False,False,0,True,0.15539417199988748,729,2,1,False
+9237375019532,VG_100K/2373750.jpg,How many white horses are there?,0,False,amt,0,0,False,False,0,True,0.15340464200016868,729,2,1,False
+30134027,VG_100K/2360641.jpg,How many umpires are in the picture?,1,True,imported_genome,1,1,False,False,0,True,0.1530791110001246,729,2,1,False
+30115483,VG_100K_2/2390769.jpg,How many kites are in the image?,1,True,imported_genome,1,1,False,False,0,True,0.15584314800003085,729,2,1,False
+9240912816582,VG_100K_2/2409128.jpg,How many monkeys are eating grapes?,0,False,amt,0,0,False,False,0,True,0.15387245000010807,729,2,1,False
+9235652612661,VG_100K/2356526.jpg,How many plates are white in the picture?,5,False,amt,5,5,False,False,0,True,0.1636299389999749,729,2,1,False
+30125617,VG_100K/2374920.jpg,How many bears are there?,1,True,imported_genome,1,1,False,False,0,True,0.15497552599981645,729,2,1,False
+30125138,VG_100K/2375730.jpg,How many colors is the street light?,4,True,imported_genome,4,4,False,False,0,True,0.15600176699990698,729,2,1,False
+30116469,VG_100K_2/2389315.jpg,How many planes are shown?,1,True,imported_genome,1,1,False,False,0,True,0.310588621000079,729,10,1,False
+923464323486,VG_100K/2346432.jpg,How many airplanes are driving in the river?,0,False,amt,0,0,False,False,0,True,0.15478050999990955,729,2,1,False
+30100995,VG_100K_2/2407682.jpg,How many players are there?,3,True,imported_genome,3,3,False,False,0,True,0.15554375000010623,729,2,1,False
+30160205,VG_100K/2316612.jpg,How many knives are there?,1,True,imported_genome,1,1,False,False,0,True,0.1544335040000533,729,2,1,False
+30105436,VG_100K_2/2405431.jpg,How many carrots are seen?,2,True,imported_genome,2,2,False,False,0,True,0.1532763969998996,729,2,1,False
+30159533,VG_100K/2317669.jpg,How many speed limit signs are there?,1,True,imported_genome,1,1,False,False,0,True,0.16720552499987207,729,2,1,False
+30151705,VG_100K/2331124.jpg,How many elephants are there?,2,True,imported_genome,2,2,False,False,0,True,0.15704554399985682,729,2,1,False
+30098795,VG_100K_2/2408829.jpg,How many lamps are in the picture?,2,True,imported_genome,2,2,False,False,0,True,0.1558846820000781,729,2,1,False
+923600037028,VG_100K/2360003.jpg,How many yellow motors are there?,0,False,amt,0,0,False,False,0,True,0.153784762999976,729,2,1,False
+30142213,VG_100K/2346838.jpg,How many people are in the kitchen?,2,True,imported_genome,2,2,False,False,0,True,0.154827424999894,729,2,1,False
+911600284713,VG_100K/1160028.jpg,How many of the people on bikes are wearing orange shirts in the image?,1,False,amt,2,2,False,False,1,False,0.30572439399998075,729,9,1,False
+9241139416120,VG_100K_2/2411394.jpg,How many red suitcases are standing up?,1,False,amt,2,2,False,False,1,False,0.16339590800021142,729,2,1,False
+30145288,VG_100K/2341731.jpg,How many people are in the picture?,2,True,imported_genome,1,1,False,False,1,False,0.15540357400004723,729,2,1,False
+30151291,VG_100K/2331830.jpg,How many skateboards are shown?,2,True,imported_genome,2,2,False,False,0,True,0.15456188000007387,729,2,1,False
+30138051,VG_100K/2353870.jpg,How many people are pictured?,5,True,imported_genome,6,6,False,False,1,False,0.15467959800002973,729,2,1,False
+9236227015332,VG_100K/2362270.jpg,How many yellow kites are in the picture?,0,False,amt,0,0,False,False,0,True,0.15726358999995682,729,2,1,False
+923862106562,VG_100K_2/2386210.jpg,How many people on the tennis court are wearing a skort?,1,False,amt,1,1,False,False,0,True,0.15401884800007792,729,2,1,False
+9237217016839,VG_100K/2372170.jpg,How many cats are drinking water?,0,False,amt,0,0,False,False,0,True,0.2933367340001496,729,9,1,False
+30141285,VG_100K/2348369.jpg,How many beverages are on the table?,2,True,imported_genome,2,2,False,False,0,True,0.1552314570001272,729,2,1,False
+923433566491,VG_100K/2343356.jpg,How many people are there crouching?,1,False,amt,2,2,False,False,1,False,0.15493447399990146,729,2,1,False
+30096123,VG_100K_2/2410216.jpg,How many men are there?,1,True,imported_genome,1,1,False,False,0,True,0.15336914399995294,729,2,1,False
+30146435,VG_100K/2339821.jpg,How many planes are in the picture?,1,True,imported_genome,1,1,False,False,0,True,0.1544161429999349,729,2,1,False
+9237711121053,VG_100K/2377111.jpg,How many round signs are on the building?,2,False,amt,2,2,False,False,0,True,0.15628224100009902,729,2,1,False
+924100689643,VG_100K_2/2410068.jpg,How many pairs of scissors are in this image?,1,False,amt,1,1,False,False,0,True,0.14964233799992144,729,2,1,False
+30120489,VG_100K_2/2383097.jpg,How many players are on the field?,1,True,imported_genome,1,1,False,False,0,True,0.2960538530001031,729,9,1,False
+30131304,VG_100K/2365277.jpg,How many towers are visible?,2,True,imported_genome,2,2,False,False,0,True,0.1544094440000663,729,2,1,False
+30105849,VG_100K_2/2405172.jpg,How many hot dogs are there?,1,True,imported_genome,1,1,False,False,0,True,0.154481756999985,729,2,1,False
+92415787401,VG_100K_2/2415787.jpg,How many pink girraffes are shown?,0,False,amt,0,0,False,False,0,True,0.15591208000000734,729,2,1,False
+30166670,VG_100K_2/2417294.jpg,How many screens?,2,True,imported_genome,2,2,False,False,0,True,0.15439224900001136,729,2,1,False
+30127380,VG_100K/2371976.jpg,How many horses are in the photo?,3,True,imported_genome,2,2,False,False,1,False,0.1553077349999512,729,2,1,False
+30118986,VG_100K_2/2385364.jpg,How many toilets do you see?,1,True,imported_genome,1,1,False,False,0,True,0.1567694620000566,729,2,1,False
+30101780,VG_100K_2/2407273.jpg,How many toilets are seen?,1,True,imported_genome,1,1,False,False,0,True,0.15634967300002245,729,2,1,False
+9239148818642,VG_100K_2/2391488.jpg,How many black dogs are to the left of the person?,0,False,amt,0,0,False,False,0,True,0.1554574510000748,729,2,1,False
+9235158915802,VG_100K/2351589.jpg,How many of the planes are landing?,0,False,amt,1,1,False,False,1,False,0.15510122999990017,729,2,1,False
+30133213,VG_100K/2361993.jpg,How many people are shown in the photo?,2,True,imported_genome,2,2,False,False,0,True,0.15409663299988097,729,2,1,False
+30133721,VG_100K/2361144.jpg,How many planes are in the foreground?,1,True,imported_genome,1,1,False,False,0,True,0.15628847000016322,729,2,1,False
+30102942,VG_100K_2/2406654.jpg,How many elephants are in the photo?,1,True,imported_genome,1,1,False,False,0,True,0.15483139899993148,729,2,1,False
+923665518576,VG_100K/2366551.jpg,How many pink birds are there?,0,False,amt,0,0,False,False,0,True,0.15654678999999305,729,2,1,False
+30110679,VG_100K_2/2398318.jpg,How many cats are on the chair?,1,True,imported_genome,1,1,False,False,0,True,0.15849147899984928,729,2,1,False
+30148887,VG_100K/2335767.jpg,How many hot dogs are there?,3,True,imported_genome,3,3,False,False,0,True,0.1553209890000744,729,2,1,False
+30106775,VG_100K_2/2404335.jpg,How many airplanes are in the picture?,1,True,imported_genome,1,1,False,False,0,True,0.15634037199993145,729,2,1,False
+30159822,VG_100K/2317216.jpg,How many dogs are there?,1,True,imported_genome,1,1,False,False,0,True,0.15586400799998046,729,2,1,False
+30127304,VG_100K/2372113.jpg,How many piers are there?,1,True,imported_genome,1,1,False,False,0,True,0.15642836500001067,729,2,1,False
+9241319010240,VG_100K_2/2413190.jpg,How many sheep have green wool?,0,False,amt,0,0,False,False,0,True,0.15531155300004684,729,2,1,False
+30111248,VG_100K_2/2397393.jpg,How many lamps in the photo?,1,True,imported_genome,1,1,False,False,0,True,0.15395717100000184,729,2,1,False
+30103675,VG_100K_2/2406305.jpg,How many bowls in the photo?,1,True,imported_genome,1,1,False,False,0,True,0.15536352699996314,729,2,1,False
+9238407712521,VG_100K_2/2384077.jpg,How many cars are in front of the bus?,1,False,amt,1,1,False,False,0,True,0.15500831000008475,729,2,1,False
+30164751,VG_100K_2/2412160.jpg,How many umbrellas are there?,1,True,imported_genome,1,1,False,False,0,True,0.15570659200011505,729,2,1,False
+30162413,VG_100K_2/2413808.jpg,How many lamp shades are on the chandelier?,6,True,imported_genome,4,4,False,False,2,False,0.15980639899999005,729,2,1,False
+30120966,VG_100K_2/2382348.jpg,How many knives are shown?,1,True,imported_genome,1,1,False,False,0,True,0.15631801099993936,729,2,1,False
+9237398513684,VG_100K/2373985.jpg,How many people are reading book?,0,False,amt,0,0,False,False,0,True,0.15670440199983204,729,2,1,False
+923662786764,VG_100K/2366278.jpg,How many people are riding a horse?,2,False,amt,2,2,False,False,0,True,0.1549338180000177,729,2,1,False
+9237974813457,VG_100K_2/2379748.jpg,How many green chairs are in the room?,1,False,amt,1,1,False,False,0,True,0.15604537199988044,729,2,1,False
+30122607,VG_100K_2/2379705.jpg,How many giraffes are there?,1,True,imported_genome,1,1,False,False,0,True,0.15450513900009355,729,2,1,False
+30114751,VG_100K_2/2391892.jpg,How many people are in the photo?,2,True,imported_genome,2,2,False,False,0,True,0.15524543200012886,729,2,1,False
+923641776172,VG_100K/2364177.jpg,How many sides of the fences can you see?,2,False,amt,2,2,False,False,0,True,0.15778239399992344,729,2,1,False
+30111606,VG_100K_2/2396856.jpg,How many people are shown?,6,True,imported_genome,6,6,False,False,0,True,0.15633032599998842,729,2,1,False
+923408527472,VG_100K/2340852.jpg,How many cakes have chocolate icing?,1,False,amt,1,1,False,False,0,True,0.15533430499999668,729,2,1,False
+30122506,VG_100K_2/2379875.jpg,How many dogs are there?,1,True,imported_genome,1,1,False,False,0,True,0.3208421780000208,729,10,1,False
+30118974,VG_100K_2/2385381.jpg,How many people are in the picture?,2,True,imported_genome,2,2,False,False,0,True,0.15590010599999005,729,2,1,False
+92373302520,VG_100K/2373302.jpg,How many cows are playing poker?,0,False,amt,0,0,False,False,0,True,0.16101013499996952,729,2,1,False
+924093736642,VG_100K_2/2409373.jpg,How many stuffed cats are in the image?,0,False,amt,0,0,False,False,0,True,0.155680269999948,729,2,1,False
+30096326,VG_100K_2/2410116.jpg,How many clocks are there?,2,True,imported_genome,2,2,False,False,0,True,0.3022931890000109,729,10,1,False
+30104074,VG_100K_2/2406131.jpg,How many birds are shown?,2,True,imported_genome,2,2,False,False,0,True,0.15552714199998263,729,2,1,False
+9232549120371,VG_100K/2325491.jpg,How many people are sitting on top of a kite in the image?,0,False,amt,0,0,False,False,0,True,0.15477109400012523,729,2,1,False
+9235869816932,VG_100K/2358698.jpg,How many of the kites are shaped like a person?,1,False,amt,2,2,False,False,1,False,0.15660172499997316,729,2,1,False
+30165092,VG_100K_2/2411932.jpg,How many laptops are on the table?,2,True,imported_genome,2,2,False,False,0,True,0.15633816500007924,729,2,1,False
+92331621201,VG_100K/2331621.jpg,How many elephants are facing forward?,1,False,amt,2,2,False,False,1,False,0.1547722860000249,729,2,1,False
+923922402993,VG_100K_2/2392240.jpg,How many people in orange are there?,1,False,amt,2,2,False,False,1,False,0.15582177999999658,729,2,1,False
+923611793068,VG_100K/2361179.jpg,How many prongs does the fork on the table have?,4,False,amt,4,4,False,False,0,True,0.1538115309999739,729,2,1,False
+9235522620234,VG_100K/2355226.jpg,How many people are wearing yellow?,1,False,amt,1,1,False,False,0,True,0.1558345860000827,729,2,1,False
+30092668,VG_100K/44.jpg,How many tables are in the picture?,4,True,imported_genome,5,5,False,False,1,False,0.30777597900009823,729,9,1,False
+30093880,VG_100K_2/2414697.jpg,How many people are in the mirror?,2,True,imported_genome,2,2,False,False,0,True,0.15476126199996543,729,2,1,False
+30154938,VG_100K/2325621.jpg,How many cats are in the photo?,1,True,imported_genome,1,1,False,False,0,True,0.1537731480000275,729,2,1,False
+30135422,VG_100K/2358303.jpg,How many clocks are there?,1,True,imported_genome,1,1,False,False,0,True,0.1577622600000268,729,2,1,False
+30149718,VG_100K/2334416.jpg,How many bears are there?,2,True,imported_genome,2,2,False,False,0,True,0.15584866700010025,729,2,1,False
+30128286,VG_100K/2370442.jpg,How many pizzas area there?,2,True,imported_genome,2,2,False,False,0,True,0.15676118999999744,729,2,1,False
+30122521,VG_100K_2/2379835.jpg,How many eggs are there?,1,True,imported_genome,1,1,False,False,0,True,0.15415905400004704,729,2,1,False
+9237008317853,VG_100K/2370083.jpg,How many people are pushing a stroller?,1,False,amt,1,1,False,False,0,True,0.15793227399990428,729,2,1,False
+923554065884,VG_100K/2355406.jpg,How many people are washing hand?,0,False,amt,0,0,False,False,0,True,0.1552443990001393,729,2,1,False
+30151402,VG_100K/2331650.jpg,How many people are shown?,1,True,imported_genome,2,2,False,False,1,False,0.15532992599992212,729,2,1,False
+923208817622,VG_100K/2320881.jpg,How many pink sinks are there in the bathroom?,0,False,amt,0,0,False,False,0,True,0.1564472580000711,729,2,1,False
+30111455,VG_100K_2/2397074.jpg,How many people are in the picture?,5,True,imported_genome,4,4,False,False,1,False,0.14913766000017858,729,2,1,False
+923514847025,VG_100K/2351484.jpg,How many buses are on fire?,0,False,amt,0,0,False,False,0,True,0.1576709429998573,729,2,1,False
+30106481,VG_100K_2/2404840.jpg,How many sandwiches are on the plate?,2,True,imported_genome,2,2,False,False,0,True,0.15507965799997692,729,2,1,False
+923432392681,VG_100K/2343239.jpg,How many people are flying a kite?,0,False,amt,0,0,False,False,0,True,0.1569584029998623,729,2,1,False
+30159455,VG_100K/2317788.jpg,How many men are there?,1,True,imported_genome,1,1,False,False,0,True,0.15404820999992808,729,2,1,False
+30123644,VG_100K_2/2378006.jpg,How many cats are there?,1,True,imported_genome,1,1,False,False,0,True,0.1582254649999868,729,2,1,False
+9237870114893,VG_100K_2/2378701.jpg,How many motorcyclists are wearing cowboy hats?,0,False,amt,0,0,False,False,0,True,0.15500861700002133,729,2,1,False
+30161676,VG_100K_2/2414505.jpg,How many windows are shown on the cake?,10,True,imported_genome,6,6,False,False,4,False,0.1576328730000114,729,2,1,False
+900010221845,VG_100K_2/1022.jpg,How many people are wrapping presents?,4,False,amt,3,3,False,False,1,False,0.16339588400001048,729,2,1,False
+923386952116,VG_100K/2338695.jpg,How many bananas are orange in the image?,0,False,amt,0,0,False,False,0,True,0.1557528870000624,729,2,1,False
+923345875070,VG_100K/2334587.jpg,How many person in the images is wearing cap?,3,False,amt,2,2,False,False,1,False,0.15635087299983752,729,2,1,False
+30112607,VG_100K_2/2395219.jpg,How many boats are in the water?,1,True,imported_genome,1,1,False,False,0,True,0.15653084100017622,729,2,1,False
+30154432,VG_100K/2326459.jpg,How many plates are there?,1,True,imported_genome,1,1,False,False,0,True,0.15588467499992475,729,2,1,False
+30122293,VG_100K_2/2380188.jpg,How many cows in the field?,6,True,imported_genome,6,6,False,False,0,True,0.1561907660000088,729,2,1,False
+30105471,VG_100K_2/2405415.jpg,How many chairs are pictured?,1,True,imported_genome,1,1,False,False,0,True,0.15725052600009803,729,2,1,False
+9235980221187,VG_100K/2359802.jpg,How many kids are sitting on top of the plane?,0,False,amt,0,0,False,False,0,True,0.1575332550000894,729,2,1,False
+30150522,VG_100K/2333152.jpg,How many signs are on the pole?,2,True,imported_genome,2,2,False,False,0,True,0.15523748200007503,729,2,1,False
+30149651,VG_100K/2334536.jpg,How many elephants are there?,1,True,imported_genome,1,1,False,False,0,True,0.15439160799996898,729,2,1,False
+9233884914632,VG_100K/2338849.jpg,How many people have their mouth open?,1,False,amt,1,1,False,False,0,True,0.15615474299988819,729,2,1,False
+9241677211583,VG_100K_2/2416772.jpg,How many planes are flying in the image?,1,False,amt,1,1,False,False,0,True,0.15583792300003552,729,2,1,False
+30117114,VG_100K_2/2388352.jpg,How many zebras are in the photo?,1,True,imported_genome,1,1,False,False,0,True,0.1568698390001373,729,2,1,False
+30109201,VG_100K_2/2400577.jpg,How many butterfly kites?,1,True,imported_genome,1,1,False,False,0,True,0.3180970910000269,729,10,1,False
+90002459653,VG_100K_2/2459.jpg,How many airplanes have green on them?,1,False,amt,1,1,False,False,0,True,0.311912798999856,729,9,1,False
+30155605,VG_100K/2324606.jpg,How many overhead lights are on?,2,True,imported_genome,3,3,False,False,1,False,0.17089844499992068,729,2,1,False
+30165682,VG_100K_2/2415507.jpg,How many buses are pictured?,2,True,imported_genome,2,2,False,False,0,True,0.15550524399986898,729,2,1,False
+9237575316933,VG_100K/2375753.jpg,How many people have a longthick braid?,1,False,amt,1,1,False,False,0,True,0.15589826200016432,729,2,1,False
+30141264,VG_100K/2348403.jpg,How many people are in photo?,6,True,imported_genome,6,6,False,False,0,True,0.1572467629998755,729,2,1,False
+9237578716238,VG_100K/2375787.jpg,How many people are wearing helmet?,1,False,amt,1,1,False,False,0,True,0.15640407299997605,729,2,1,False

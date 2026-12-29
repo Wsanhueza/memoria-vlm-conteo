@@ -1,0 +1,31 @@
+BENCHMARK: SINTETICO_REV
+MODELO: Qwen/Qwen2-VL-2B-Instruct (revision=1860c46f12b7449d0f5b426a7474ab715342bc65)
+FECHA: 2026-12-29T02:39:19.407522
+MUESTRA: 525 (benchmark_sintetico/2D_rev.py, semilla 42)
+--------------------------------------------------
+VRAM_PICO_MB: 5107.15
+RAM_PICO_MB: 2850.14
+VRAM_TRAS_CARGA_MB: 4215.20
+GPU: NVIDIA L4
+DTYPE: torch.bfloat16
+CALENTAMIENTO: 3 imágenes dummy 1024x1024 fuera de la muestra (no se guardan)
+MAX_NEW_TOKENS: 32
+TRUNCADAS: 0
+TOKENS_IMAGEN_MEDIANA: 1369
+TOKENS_IMAGEN_MAX: 1369
+TOKENS_GENERADOS_MAX: 4
+TIEMPO_MEDIANA_SEG: 0.8620
+TRANSFORMERS: 4.46.2
+--------------------------------------------------
+GLOBAL: n=525 accuracy_total=0.1505 accuracy_validas=0.1505 mae_validas=4.2629 parse_fail=0.0000
+--------------------------------------------------
+DESGLOSE (experimento / estrato o condicion)
+  solo_contar / 1-15: n=75 accuracy_total=0.2933 accuracy_validas=0.2933 mae_validas=1.0800 parse_fail=0.0000
+  solo_contar / 16-30: n=50 accuracy_total=0.0400 accuracy_validas=0.0400 mae_validas=1.3800 parse_fail=0.0000
+  solo_contar / 31-60: n=50 accuracy_total=0.0000 accuracy_validas=0.0000 mae_validas=6.0600 parse_fail=0.0000
+  solo_contar / 61-150: n=50 accuracy_total=0.0000 accuracy_validas=0.0000 mae_validas=24.4400 parse_fail=0.0000
+  distractores / ninguno: n=60 accuracy_total=0.3500 accuracy_validas=0.3500 mae_validas=0.8000 parse_fail=0.0000
+  distractores / distinto: n=60 accuracy_total=0.2833 accuracy_validas=0.2833 mae_validas=1.7333 parse_fail=0.0000
+  distractores / parecido: n=60 accuracy_total=0.2000 accuracy_validas=0.2000 mae_validas=1.4167 parse_fail=0.0000
+  tamano / 35px: n=60 accuracy_total=0.0333 accuracy_validas=0.0333 mae_validas=2.6167 parse_fail=0.0000
+  tamano / 70px: n=60 accuracy_total=0.0500 accuracy_validas=0.0500 mae_validas=2.8167 parse_fail=0.0000

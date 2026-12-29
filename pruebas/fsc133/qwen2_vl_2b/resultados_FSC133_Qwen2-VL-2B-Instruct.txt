@@ -1,0 +1,27 @@
+BENCHMARK: FSC133
+MODELO: Qwen/Qwen2-VL-2B-Instruct (revision=1860c46f12b7449d0f5b426a7474ab715342bc65)
+FECHA: 2026-12-29T01:29:54.766597
+MUESTRA: 200 (4 estratos de 50, semilla 42; pruebas/fsc133/muestra_fsc133.csv)
+--------------------------------------------------
+VRAM_PICO_MB: 4555.61
+RAM_PICO_MB: 2878.59
+VRAM_TRAS_CARGA_MB: 4215.20
+GPU: NVIDIA L4
+DTYPE: torch.bfloat16
+CALENTAMIENTO: 3 preguntas fuera de la muestra (no se guardan)
+MAX_NEW_TOKENS: 32
+TRUNCADAS: 0
+TOKENS_IMAGEN_MEDIANA: 252
+TOKENS_GENERADOS_MAX: 4
+TRANSFORMERS: 4.46.2
+--------------------------------------------------
+PARSE_FAIL_RATE: 0.0100
+ACCURACY_EXACTA_SOBRE_TODAS: 0.0900
+MAE_SOBRE_VALIDAS: 15.4596
+TIEMPO_MEDIANA_SEG: 0.1859
+--------------------------------------------------
+DESGLOSE_POR_ESTRATO
+  7-15: n=50 accuracy=0.2400 parse_fail=0.0000 mae=1.5200
+  16-30: n=50 accuracy=0.1200 parse_fail=0.0000 mae=6.5800
+  31-60: n=50 accuracy=0.0000 parse_fail=0.0000 mae=21.0200
+  61-150: n=50 accuracy=0.0000 parse_fail=0.0400 mae=33.4375

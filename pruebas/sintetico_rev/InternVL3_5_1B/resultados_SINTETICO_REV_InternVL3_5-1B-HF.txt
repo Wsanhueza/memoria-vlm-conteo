@@ -1,0 +1,31 @@
+BENCHMARK: SINTETICO_REV
+MODELO: OpenGVLab/InternVL3_5-1B-HF (revision=9191dbccf312b537016f041b25d61c72e7c5c9f3)
+FECHA: 2026-12-29T01:46:53.967271
+MUESTRA: 525 (benchmark_sintetico/2D_rev.py, semilla 42)
+--------------------------------------------------
+VRAM_PICO_MB: 2423.20
+RAM_PICO_MB: 2200.75
+VRAM_TRAS_CARGA_MB: 2171.89
+GPU: NVIDIA L4
+DTYPE: torch.bfloat16
+CALENTAMIENTO: 3 imágenes dummy 1024x1024 fuera de la muestra (no se guardan)
+MAX_NEW_TOKENS: 32
+TRUNCADAS: 0
+TOKENS_IMAGEN_MEDIANA: 2560
+TOKENS_IMAGEN_MAX: 2560
+TOKENS_GENERADOS_MAX: 4
+TIEMPO_MEDIANA_SEG: 0.4064
+TRANSFORMERS: 5.24.1
+--------------------------------------------------
+GLOBAL: n=525 accuracy_total=0.2286 accuracy_validas=0.2286 mae_validas=3.6457 parse_fail=0.0000
+--------------------------------------------------
+DESGLOSE (experimento / estrato o condicion)
+  solo_contar / 1-15: n=75 accuracy_total=0.4533 accuracy_validas=0.4533 mae_validas=0.6800 parse_fail=0.0000
+  solo_contar / 16-30: n=50 accuracy_total=0.0400 accuracy_validas=0.0400 mae_validas=2.2400 parse_fail=0.0000
+  solo_contar / 31-60: n=50 accuracy_total=0.0200 accuracy_validas=0.0200 mae_validas=3.9400 parse_fail=0.0000
+  solo_contar / 61-150: n=50 accuracy_total=0.0000 accuracy_validas=0.0000 mae_validas=19.0200 parse_fail=0.0000
+  distractores / ninguno: n=60 accuracy_total=0.5833 accuracy_validas=0.5833 mae_validas=0.4500 parse_fail=0.0000
+  distractores / distinto: n=60 accuracy_total=0.5167 accuracy_validas=0.5167 mae_validas=0.7167 parse_fail=0.0000
+  distractores / parecido: n=60 accuracy_total=0.1000 accuracy_validas=0.1000 mae_validas=2.2667 parse_fail=0.0000
+  tamano / 35px: n=60 accuracy_total=0.1167 accuracy_validas=0.1167 mae_validas=2.3167 parse_fail=0.0000
+  tamano / 70px: n=60 accuracy_total=0.0667 accuracy_validas=0.0667 mae_validas=4.3000 parse_fail=0.0000

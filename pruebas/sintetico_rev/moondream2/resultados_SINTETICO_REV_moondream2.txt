@@ -1,0 +1,31 @@
+BENCHMARK: SINTETICO_REV
+MODELO: vikhyatk/moondream2 (revision=9a7d4024050840e001defacec2b00727e89149e6)
+FECHA: 2026-12-29T02:06:34.401065
+MUESTRA: 525 (benchmark_sintetico/2D_rev.py, semilla 42)
+--------------------------------------------------
+VRAM_PICO_MB: 4232.55
+RAM_PICO_MB: 2332.27
+VRAM_TRAS_CARGA_MB: 3680.21
+GPU: NVIDIA L4
+DTYPE: torch.bfloat16
+CALENTAMIENTO: 3 imágenes dummy 1024x1024 fuera de la muestra (no se guardan)
+MAX_NEW_TOKENS: 32
+TRUNCADAS: 0
+TOKENS_IMAGEN_MEDIANA: 729
+TOKENS_IMAGEN_MAX: 729
+TOKENS_GENERADOS_MAX: 1
+TIEMPO_MEDIANA_SEG: 0.3432
+TRANSFORMERS: 4.57.6
+--------------------------------------------------
+GLOBAL: n=525 accuracy_total=0.2743 accuracy_validas=0.2743 mae_validas=15.6724 parse_fail=0.0000
+--------------------------------------------------
+DESGLOSE (experimento / estrato o condicion)
+  solo_contar / 1-15: n=75 accuracy_total=0.5333 accuracy_validas=0.5333 mae_validas=0.5867 parse_fail=0.0000
+  solo_contar / 16-30: n=50 accuracy_total=0.0000 accuracy_validas=0.0000 mae_validas=9.6000 parse_fail=0.0000
+  solo_contar / 31-60: n=50 accuracy_total=0.0000 accuracy_validas=0.0000 mae_validas=31.6000 parse_fail=0.0000
+  solo_contar / 61-150: n=50 accuracy_total=0.0000 accuracy_validas=0.0000 mae_validas=92.4000 parse_fail=0.0000
+  distractores / ninguno: n=60 accuracy_total=0.7000 accuracy_validas=0.7000 mae_validas=0.3333 parse_fail=0.0000
+  distractores / distinto: n=60 accuracy_total=0.3167 accuracy_validas=0.3167 mae_validas=1.4833 parse_fail=0.0000
+  distractores / parecido: n=60 accuracy_total=0.2000 accuracy_validas=0.2000 mae_validas=1.6500 parse_fail=0.0000
+  tamano / 35px: n=60 accuracy_total=0.2167 accuracy_validas=0.2167 mae_validas=10.9000 parse_fail=0.0000
+  tamano / 70px: n=60 accuracy_total=0.3000 accuracy_validas=0.3000 mae_validas=10.7000 parse_fail=0.0000

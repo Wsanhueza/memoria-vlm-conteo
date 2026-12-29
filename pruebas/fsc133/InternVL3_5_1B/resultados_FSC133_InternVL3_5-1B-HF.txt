@@ -1,0 +1,27 @@
+BENCHMARK: FSC133
+MODELO: OpenGVLab/InternVL3_5-1B-HF (revision=9191dbccf312b537016f041b25d61c72e7c5c9f3)
+FECHA: 2026-12-29T01:07:54.868430
+MUESTRA: 200 (4 estratos de 50, semilla 42; pruebas/fsc133/muestra_fsc133.csv)
+--------------------------------------------------
+VRAM_PICO_MB: 2536.68
+RAM_PICO_MB: 2421.04
+VRAM_TRAS_CARGA_MB: 2171.89
+GPU: NVIDIA L4
+DTYPE: torch.bfloat16
+CALENTAMIENTO: 3 preguntas fuera de la muestra (no se guardan)
+MAX_NEW_TOKENS: 32
+TRUNCADAS: 0
+TOKENS_IMAGEN_MEDIANA: 1792
+TOKENS_GENERADOS_MAX: 4
+TRANSFORMERS: 5.24.1
+--------------------------------------------------
+PARSE_FAIL_RATE: 0.0000
+ACCURACY_EXACTA_SOBRE_TODAS: 0.0700
+MAE_SOBRE_VALIDAS: 19.5950
+TIEMPO_MEDIANA_SEG: 0.2805
+--------------------------------------------------
+DESGLOSE_POR_ESTRATO
+  7-15: n=50 accuracy=0.2200 parse_fail=0.0000 mae=2.4200
+  16-30: n=50 accuracy=0.0400 parse_fail=0.0000 mae=7.6400
+  31-60: n=50 accuracy=0.0200 parse_fail=0.0000 mae=14.7400
+  61-150: n=50 accuracy=0.0000 parse_fail=0.0000 mae=53.5800

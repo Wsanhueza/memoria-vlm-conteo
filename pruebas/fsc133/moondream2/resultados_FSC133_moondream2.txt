@@ -1,0 +1,27 @@
+BENCHMARK: FSC133
+MODELO: vikhyatk/moondream2 (revision=9a7d4024050840e001defacec2b00727e89149e6)
+FECHA: 2026-12-29T01:12:42.165166
+MUESTRA: 200 (4 estratos de 50, semilla 42; pruebas/fsc133/muestra_fsc133.csv)
+--------------------------------------------------
+VRAM_PICO_MB: 4280.61
+RAM_PICO_MB: 2327.46
+VRAM_TRAS_CARGA_MB: 3680.21
+GPU: NVIDIA L4
+DTYPE: torch.bfloat16
+CALENTAMIENTO: 3 preguntas fuera de la muestra (no se guardan)
+MAX_NEW_TOKENS: 32
+TRUNCADAS: 0
+TOKENS_IMAGEN_MEDIANA: 729
+TOKENS_GENERADOS_MAX: 1
+TRANSFORMERS: 4.57.6
+--------------------------------------------------
+PARSE_FAIL_RATE: 0.0000
+ACCURACY_EXACTA_SOBRE_TODAS: 0.1150
+MAE_SOBRE_VALIDAS: 30.1950
+TIEMPO_MEDIANA_SEG: 0.3004
+--------------------------------------------------
+DESGLOSE_POR_ESTRATO
+  7-15: n=50 accuracy=0.4400 parse_fail=0.0000 mae=0.9200
+  16-30: n=50 accuracy=0.0000 parse_fail=0.0000 mae=9.3200
+  31-60: n=50 accuracy=0.0200 parse_fail=0.0000 mae=28.7400
+  61-150: n=50 accuracy=0.0000 parse_fail=0.0000 mae=81.8000

@@ -81,7 +81,9 @@ Muestra independiente de CAPTURe. Está en `pruebas/fsc133/muestra_fsc133.csv`:
 - el CSV guarda el `split` de FSC-133 (train/val/test) y 3 imágenes extra con `uso = calentamiento`.
 
 Prompt: *"How many {objeto} are there in the image?"* + sufijo. El notebook lee `fsc133_muestra.zip`
-(`manifiesto.csv` + `images/`), que se arma en local en `dataset/fsc133/` y se sube a Colab.
+(`manifiesto.csv` + `images/`), que se arma en local con `dataset/fsc133.ipynb` y se sube a Colab. Ese
+notebook baja las anotaciones de FSC-133 (repositorio `ActiveVisionLab/LearningToCountAnything`), FSC-147-D
+(repositorio de CounTX) y las imágenes de FSC-147, comprueba sus MD5 y las reglas de la muestra, y arma el zip.
 
 ### 2.4 Sintético 2D revisado
 
@@ -169,7 +171,7 @@ Cada corrida deja dos archivos:
 Carpetas `<modelo>`: `moondream2`, `qwen2_vl_2b`, `InternVL3_5_1B` y `paligemma2_3b`. Las carpetas
 `InternVL2_1B` son del piloto (sección 7).
 
-En `dataset/` solo van a git los scripts y notebooks (`capture.ipynb`, `fsc147.ipynb`, `tallyqa.py`); las
+En `dataset/` solo van a git los scripts y notebooks (`capture.ipynb`, `fsc147.ipynb`, `fsc133.ipynb`, `tallyqa.py`); las
 imágenes y anotaciones quedan en local. Tampoco van a git la carpeta de memoria, presentaciones y
 bibliografía, ni `pruebas/explicabilidad/conjunto_v2/`, que se obtiene descomprimiendo su zip.
 
@@ -230,8 +232,9 @@ de la sección 3.
 
 - InternVL3.5-1B-HF no fija la versión de `transformers`: usa la de Colab si es ≥ 4.52.1. La versión real
   queda en el `.txt`.
-- La selección de la muestra de FSC-133 y el armado de `fsc133_muestra.zip` todavía no tienen un script en
-  `dataset/`. La muestra queda fijada en `pruebas/fsc133/muestra_fsc133.csv`.
+- El código que seleccionó la muestra de FSC-133 no quedó guardado. La muestra fija es
+  `pruebas/fsc133/muestra_fsc133.csv`; `dataset/fsc133.ipynb` comprueba que cumple las reglas y arma el zip a
+  partir de ella, pero no la vuelve a sortear.
 - Algunas celdas de texto de los notebooks conservan frases del piloto, como "alcanza con una T4 gratuita" o
   "las 50 preguntas". No cambian la ejecución.
 - Los scripts de explicabilidad citan un documento de diseño que ya no está en el repositorio.

@@ -1,0 +1,27 @@
+BENCHMARK: FSC133
+MODELO: google/paligemma2-3b-mix-448 (revision=1406c92ec87d32cc6b983239278901b904ba7a51)
+FECHA: 2026-12-29T01:20:37.576678
+MUESTRA: 200 (4 estratos de 50, semilla 42; pruebas/fsc133/muestra_fsc133.csv)
+--------------------------------------------------
+VRAM_PICO_MB: 6042.87
+RAM_PICO_MB: 3081.63
+VRAM_TRAS_CARGA_MB: 5796.18
+GPU: NVIDIA L4
+DTYPE: torch.bfloat16
+CALENTAMIENTO: 3 preguntas fuera de la muestra (no se guardan)
+MAX_NEW_TOKENS: 32
+TRUNCADAS: 0
+TOKENS_IMAGEN_MEDIANA: 1024
+TOKENS_GENERADOS_MAX: 17
+TRANSFORMERS: 4.46.2
+--------------------------------------------------
+PARSE_FAIL_RATE: 0.0200
+ACCURACY_EXACTA_SOBRE_TODAS: 0.0750
+MAE_SOBRE_VALIDAS: 271.3469
+TIEMPO_MEDIANA_SEG: 0.3091
+--------------------------------------------------
+DESGLOSE_POR_ESTRATO
+  7-15: n=50 accuracy=0.3000 parse_fail=0.0000 mae=1.9800
+  16-30: n=50 accuracy=0.0000 parse_fail=0.0200 mae=17.6939
+  31-60: n=50 accuracy=0.0000 parse_fail=0.0200 mae=34.6735
+  61-150: n=50 accuracy=0.0000 parse_fail=0.0400 mae=1052.4792
